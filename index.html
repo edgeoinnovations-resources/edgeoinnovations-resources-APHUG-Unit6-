@@ -1,0 +1,1683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌍</text></svg>">
+<title>AP Human Geography — Unit 6: Cities and Urban Land-Use Patterns and Processes</title>
+<style>
+:root{
+  --parchment:#f5eeDC; --parchment2:#efe5c8; --ink:#2c2318; --ink-soft:#5a4d3a;
+  --stamp-red:#a33b2e; --stamp-blue:#2e5a7a; --stamp-green:#4a6b3a; --gold:#b8860b;
+  --card:#fffdf5; --line:#d8c9a3; --ok:#2f7d4f; --warn:#b26a1f; --bad:#a33b2e;
+  --shadow:0 3px 10px rgba(60,45,20,.18);
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+body{font-family:Georgia,'Times New Roman',serif; background:var(--parchment); color:var(--ink); min-height:100vh;
+  background-image:radial-gradient(circle at 20% 10%, rgba(184,134,11,.06), transparent 40%),radial-gradient(circle at 85% 80%, rgba(46,90,122,.05), transparent 45%);}
+h1,h2,h3,h4{font-family:Georgia,serif; letter-spacing:.4px;}
+button{font-family:inherit; cursor:pointer;}
+header{background:linear-gradient(160deg,#2c2318,#453723); color:#f0e6cd; padding:18px 24px 14px; border-bottom:4px double var(--gold);}
+header h1{font-size:1.35rem; font-variant:small-caps; letter-spacing:1.5px;}
+header .sub{font-size:.85rem; color:#cdbd97; font-style:italic; margin-top:2px;}
+nav{display:flex; flex-wrap:wrap; gap:6px; padding:10px 20px; background:#3b3020; border-bottom:2px solid var(--gold); position:sticky; top:0; z-index:50;}
+nav button{background:transparent; border:1px solid #7a6a48; color:#e8dcbc; padding:6px 13px; border-radius:4px; font-size:.85rem; transition:.15s;}
+nav button:hover{background:#544529;}
+nav button.active{background:var(--gold); color:#241d10; border-color:var(--gold); font-weight:bold;}
+nav button.locked{opacity:.45;}
+nav button .lockic{font-size:.75rem;}
+main{max-width:1000px; margin:0 auto; padding:26px 18px 80px;}
+.view{display:none;} .view.on{display:block;}
+.card{background:var(--card); border:1px solid var(--line); border-radius:8px; box-shadow:var(--shadow); padding:20px 22px; margin-bottom:18px;}
+.card h2{font-variant:small-caps; color:var(--stamp-blue); border-bottom:2px solid var(--line); padding-bottom:6px; margin-bottom:12px;}
+.card h3{color:var(--ink-soft); margin:14px 0 8px;}
+.muted{color:var(--ink-soft); font-size:.9rem;}
+.small{font-size:.82rem;}
+.tag{display:inline-block; font-size:.7rem; padding:2px 8px; border-radius:10px; border:1px solid var(--line); background:var(--parchment2); color:var(--ink-soft); margin-left:6px; vertical-align:middle; font-family:Verdana,sans-serif;}
+.tag.core{background:#dfe9db; border-color:#9db78f; color:#33512a;}
+.tag.dok1{background:#e7edf3; color:#2e5a7a;} .tag.dok2{background:#e9efdf; color:#4a6b3a;}
+.tag.dok3{background:#f3ead9; color:#8a5a12;} .tag.dok4{background:#f0dfdc; color:#a33b2e;}
+.btn{background:var(--stamp-blue); color:#fff; border:none; padding:9px 18px; border-radius:5px; font-size:.92rem; box-shadow:var(--shadow);}
+.btn:hover{filter:brightness(1.12);}
+.btn.gold{background:var(--gold);} .btn.green{background:var(--ok);} .btn.red{background:var(--stamp-red);}
+.btn.ghost{background:transparent; color:var(--stamp-blue); border:1.5px solid var(--stamp-blue); box-shadow:none;}
+.btn:disabled{opacity:.5; cursor:not-allowed;}
+.btn.sm{padding:5px 12px; font-size:.8rem;}
+.row{display:flex; gap:12px; flex-wrap:wrap; align-items:center;}
+.grid2{display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:16px;}
+.grid3{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px;}
+/* Passport */
+.passport-topic{border:1.5px solid var(--line); border-radius:8px; padding:14px; background:var(--card); position:relative;}
+.passport-topic h4{font-size:.95rem; color:var(--stamp-blue);}
+.meter{height:9px; background:var(--parchment2); border-radius:5px; margin-top:8px; overflow:hidden; border:1px solid var(--line);}
+.meter>div{height:100%; background:linear-gradient(90deg,var(--stamp-blue),var(--ok)); border-radius:5px; transition:width .5s;}
+.stamp{position:absolute; top:8px; right:10px; font-size:1.5rem; transform:rotate(-12deg); opacity:0; transition:.4s;}
+.stamp.got{opacity:1;}
+.stagecard{border:2px solid var(--line); border-radius:10px; padding:16px; background:var(--card); box-shadow:var(--shadow);}
+.stagecard.locked{opacity:.55; background:var(--parchment2);}
+.stagecard h3{color:var(--stamp-red); font-variant:small-caps;}
+/* Flashcards */
+.fcard{max-width:520px; margin:0 auto; perspective:1200px; cursor:pointer;}
+.fcard-inner{position:relative; width:100%; min-height:260px; transition:transform .5s; transform-style:preserve-3d;}
+.fcard.flipped .fcard-inner{transform:rotateY(180deg);}
+.fface{position:absolute; inset:0; backface-visibility:hidden; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; border:2px solid var(--gold); border-radius:12px; background:var(--card); padding:24px; box-shadow:var(--shadow); text-align:center;}
+.fface.back{transform:rotateY(180deg); background:#fbf6e7;}
+.fface .term{font-size:1.5rem; font-weight:bold; color:var(--stamp-blue);}
+.fface .def{font-size:1rem; line-height:1.55;}
+.audio-btn{background:var(--stamp-red); color:#fff; border:none; width:46px; height:46px; border-radius:50%; font-size:1.2rem; box-shadow:var(--shadow);}
+.audio-btn.sm{width:30px; height:30px; font-size:.8rem;}
+.audio-btn:disabled{background:#bbb;}
+/* Quiz options */
+.opt{display:block; width:100%; text-align:left; margin:7px 0; padding:11px 14px; border:1.5px solid var(--line); border-radius:6px; background:var(--card); font-size:.95rem; transition:.15s;}
+.opt:hover{border-color:var(--stamp-blue); background:#f3f7fa;}
+.opt.right{background:#e2efe2; border-color:var(--ok); font-weight:bold;}
+.opt.wrong{background:#f6e2df; border-color:var(--bad);}
+.opt:disabled{cursor:default;}
+/* Drag & drop */
+.chip{display:inline-block; padding:8px 14px; border:1.5px solid var(--stamp-blue); border-radius:20px; background:#eef4f8; margin:5px; cursor:grab; font-size:.88rem; user-select:none;}
+.chip.sel{outline:3px solid var(--gold); background:#fdf3d7;}
+.chip.done{opacity:.35; cursor:default;}
+.bin{border:2px dashed var(--line); border-radius:8px; min-height:90px; padding:10px; background:var(--parchment2); transition:.15s;}
+.bin.over{border-color:var(--gold); background:#f7edd2;}
+.bin h4{font-size:.85rem; color:var(--ink-soft); margin-bottom:6px; text-align:center;}
+.bin .placed{display:inline-block; padding:4px 10px; margin:3px; border-radius:14px; font-size:.78rem; background:var(--card); border:1px solid var(--line);}
+.bin .placed.ok{border-color:var(--ok); background:#e2efe2;}
+.bin .placed.no{border-color:var(--bad); background:#f6e2df; text-decoration:line-through;}
+/* Blitz */
+.blitz-hud{display:flex; justify-content:space-between; font-family:Verdana,sans-serif; font-size:.9rem; background:#3b3020; color:#f0e6cd; padding:9px 16px; border-radius:6px; margin-bottom:14px;}
+.blitz-hud b{color:var(--gold);}
+/* Chat / debate */
+.chatbox{max-height:430px; overflow-y:auto; border:1px solid var(--line); border-radius:8px; padding:14px; background:var(--parchment2); margin-bottom:12px;}
+.msg{margin:9px 0; padding:11px 14px; border-radius:9px; max-width:88%; line-height:1.5; font-size:.93rem; white-space:pre-wrap;}
+.msg.ai{background:#e9e1cd; border:1px solid var(--line);}
+.msg.me{background:#dfe9f0; border:1px solid #b3c8d6; margin-left:auto;}
+.msg.judge{background:#f5e9d0; border:2px solid var(--gold);}
+.msg .who{font-size:.7rem; text-transform:uppercase; letter-spacing:1px; color:var(--ink-soft); margin-bottom:4px; font-family:Verdana,sans-serif;}
+textarea{width:100%; min-height:90px; padding:10px; border:1.5px solid var(--line); border-radius:6px; font-family:inherit; font-size:.95rem; background:var(--card); resize:vertical;}
+input[type=text],input[type=password],select{padding:8px 10px; border:1.5px solid var(--line); border-radius:5px; font-family:inherit; font-size:.9rem; background:var(--card);}
+/* Grading */
+.gr-row{display:flex; gap:10px; align-items:flex-start; padding:9px 0; border-bottom:1px dashed var(--line);}
+.gr-ic{font-size:1.1rem; width:26px; text-align:center; flex-shrink:0;}
+.gr-pt{font-weight:bold; font-size:.85rem; color:var(--stamp-blue); width:70px; flex-shrink:0;}
+.feedback-good{background:#e6efe6; border-left:4px solid var(--ok); padding:10px 14px; border-radius:0 6px 6px 0; margin:8px 0;}
+.feedback-bad{background:#f6e9e7; border-left:4px solid var(--bad); padding:10px 14px; border-radius:0 6px 6px 0; margin:8px 0;}
+.spin{display:inline-block; width:16px; height:16px; border:3px solid var(--line); border-top-color:var(--stamp-blue); border-radius:50%; animation:sp 1s linear infinite; vertical-align:middle;}
+@keyframes sp{to{transform:rotate(360deg)}}
+.banner{padding:10px 16px; border-radius:6px; margin-bottom:14px; font-size:.9rem;}
+.banner.info{background:#e7edf3; border:1px solid #b3c8d6;}
+.banner.warn{background:#f7edd2; border:1px solid var(--gold);}
+video{width:100%; border-radius:8px; border:2px solid var(--line); background:#000;}
+.vgrid{display:grid; grid-template-columns:1fr; gap:22px;}
+.scorebar{display:flex; gap:8px; flex-wrap:wrap; margin:10px 0;}
+.scorebar .pt{width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:Verdana,sans-serif; font-size:.8rem; border:2px solid var(--line); background:var(--parchment2);}
+.scorebar .pt.won{background:var(--ok); color:#fff; border-color:var(--ok);}
+.scorebar .pt.lost{background:var(--bad); color:#fff; border-color:var(--bad);}
+canvas#vmap{border:2px solid var(--line); border-radius:8px; background:#f3ecd8; cursor:crosshair; max-width:100%;}
+.footer-note{text-align:center; color:var(--ink-soft); font-size:.78rem; margin-top:40px; font-style:italic;}
+table.report{width:100%; border-collapse:collapse; font-size:.88rem;}
+table.report th,table.report td{border:1px solid var(--line); padding:7px 10px; text-align:left;}
+table.report th{background:var(--parchment2); font-variant:small-caps;}
+.bigscore{font-size:2.6rem; text-align:center; color:var(--stamp-blue); font-weight:bold; margin:10px 0;}
+.confetti{font-size:1.6rem; text-align:center;}
+@media(max-width:640px){ main{padding:16px 10px 60px;} .card{padding:14px;} }
+</style>
+</head>
+<body>
+<header>
+  <h1>🏙️ Unit 6 · Cities and Urban Land-Use Patterns and Processes</h1>
+  <div class="sub">An interactive expedition through the world's cities — from ancient hearths to edge cities — earn your Geographer's Passport</div>
+</header>
+<nav id="nav"></nav>
+<main id="app"></main>
+<div class="footer-note">Built from the AP® Human Geography CED (© College Board), AMSCO Unit 1 materials, and Paul's study library. AI grading: cold reader, warm explanations.</div>
+</body>
+<script>
+"use strict";
+/* ============ UNIT 6 DATA — Cities and Urban Land-Use Patterns and Processes ============ */
+const U = {
+num: 6,
+title: "Cities and Urban Land-Use Patterns and Processes",
+emoji: "🏙️",
+subtitle: "An interactive expedition through the world's cities — from ancient hearths to edge cities — earn your Geographer's Passport",
+intro: "More than half of humanity now lives in cities, and this unit is your field kit for reading them: why cities sit where they sit, why skylines rise where they rise, and why a neighborhood's fate can be traced to a line drawn on a 1930s map. You'll master the urban models, decode the urban hierarchy, and confront the challenges of sprawl, segregation, and sustainability. Climb the DOK stages, collect your stamps, and by the Boss Battle you'll read any city like a geographer.",
+
+TOPICS: {
+ "6.1":{name:"The Origin and Influences of Urbanization", lo:"PSO-6.A"},
+ "6.2":{name:"Cities Across the World", lo:"PSO-6.A"},
+ "6.3":{name:"Cities and Globalization", lo:"PSO-6.B"},
+ "6.4":{name:"The Size and Distribution of Cities", lo:"PSO-6.C"},
+ "6.5":{name:"The Internal Structure of Cities", lo:"PSO-6.D"},
+ "6.6":{name:"Density and Land Use", lo:"IMP-6.A"},
+ "6.7":{name:"Infrastructure", lo:"IMP-6.B"},
+ "6.8":{name:"Urban Sustainability", lo:"IMP-6.C/D"},
+ "6.9":{name:"Urban Data", lo:"IMP-6.E"},
+ "6.10":{name:"Challenges of Urban Changes", lo:"SPS-6.A"},
+ "6.11":{name:"Challenges of Urban Sustainability", lo:"SPS-6.B"}
+},
+
+VOCAB: [
+{t:"Action Space", topic:"6.9", tier:"plus", a:"01 Action Space and the Urban Environment.mp3",
+ d:"The geographic area a person actually moves through and knows from daily life — home, work, school, shopping. Income, car access, transit, and perceived safety mean two residents of the same metro can inhabit radically different effective cities."},
+{t:"Beaux Arts", topic:"6.6", tier:"plus", a:"02 Beaux Arts.mp3",
+ d:"A monumental, ornament-rich architectural and planning style (1880s–1920s) of classical columns, grand symmetry, and axial boulevards. It powered the American City Beautiful movement's civic centers and grand rail stations."},
+{t:"Blockbusting", topic:"6.10", tier:"core", a:"03 Blockbusting.mp3",
+ d:"A mid-20th-century real estate scheme: agents scared white homeowners into selling cheap by warning that Black families were moving in, then resold at inflated prices to minority buyers. It profited agents while accelerating segregation; outlawed by the Fair Housing Act (1968)."},
+{t:"Central Business District (CBD)", topic:"6.5", tier:"core", a:"04 Central Business District (CBD).mp3",
+ d:"The commercial core of a city — highest land values, greatest accessibility, tallest buildings, converging transit. Bid-rent competition keeps its resident population small compared with its enormous daytime crowd."},
+{t:"Central Place Theory", topic:"6.4", tier:"core", a:"05 Central Place Theory.mp3",
+ d:"Explains settlement size and spacing through market areas, using range (the maximum distance people will travel for a good) and threshold (the minimum customers needed to support it). High-order services cluster in few large cities; low-order services appear everywhere."},
+{t:"Christaller's Central Place Theory", topic:"6.4", tier:"core", a:"06 Christaller's Central Place Theory.mp3",
+ d:"Walter Christaller (1933) formalized central place theory on a uniform plain, showing market areas form interlocking hexagons — the only shape that tiles space without gaps. The result: a nested hierarchy of hamlets, villages, towns, and cities at regular spacing."},
+{t:"Cities / Urban Areas", topic:"6.1", tier:"core", a:"07 Cities-Urban Areas.mp3",
+ d:"A city is a nucleated settlement with legal boundaries, dense population, and concentrated political-economic functions; an urban area is the continuously built-up territory regardless of municipal lines — defined by density and land use, not politics."},
+{t:"Colonial Cities", topic:"6.2", tier:"plus", a:"08 Colonial Cities.mp3",
+ d:"Cities founded or restructured by European powers for extraction, administration, and trade — typically coastal or on navigable rivers, with a European-style plaza-and-grid core kept separate from indigenous quarters."},
+{t:"Congregation vs. Segregation", topic:"6.10", tier:"plus", a:"09 Congregation vs. Segregation.mp3",
+ d:"Congregation is voluntary clustering of a group for mutual support and identity (an ethnic enclave); segregation is involuntary separation imposed by law, policy, or market discrimination (a ghetto). The key difference is agency: who chose the separation."},
+{t:"Conurbation", topic:"6.2", tier:"plus", a:"10 Conurbations.mp3",
+ d:"An extended urban area formed when two or more once-separate cities and their suburbs grow together into one continuous built-up region — often still politically fragmented into dozens of municipalities."},
+{t:"Conurbations in the United States", topic:"6.2", tier:"plus", a:"11 Conurbations in the United States.mp3",
+ d:"The classic U.S. example is the BosWash megalopolis — Boston through New York and Philadelphia to Washington, D.C., named by Jean Gottmann (1961). Others include ChiPitts on the Great Lakes, Southern California, and the Texas Triangle."},
+{t:"Cycle of Poverty", topic:"6.10", tier:"plus", a:"12 Cycle of Poverty.mp3",
+ d:"How disadvantage passes between generations: low income limits schooling, health care, and job networks, which limits the next generation's earnings. It is spatially reinforced where school funding and services are tied to neighborhood."},
+{t:"Edge Cities", topic:"6.2", tier:"core", a:"13 Edge Cities.mp3",
+ d:"Nodes of offices, retail, and entertainment that rise on the suburban periphery — typically at highway interchanges or airports (term coined by Joel Garreau, 1991). Automobile-dependent, with no traditional pedestrian downtown."},
+{t:"Environmental Ramifications of Urbanization", topic:"6.11", tier:"core", a:"14 Environmental Ramifications of Urbanization.mp3",
+ d:"Impervious surfaces increase runoff and flooding, vegetation loss raises temperatures, and cities concentrate air pollution, waste, and energy demand while sprawl eats farmland — though dense cities can be more resource-efficient per person than sprawl."},
+{t:"European Cities", topic:"6.2", tier:"plus", a:"15 European Cities.mp3",
+ d:"Compact, high-density cities with historic cores of narrow streets, low skylines, and strong transit. Because elites historically favored the center, poverty often concentrates in peripheral high-rises — the inverse of the classic North American pattern."},
+{t:"European Feudal Cities", topic:"6.2", tier:"plus", a:"16 European Feudal Cities.mp3",
+ d:"Small, walled, defensive medieval settlements organized around a castle or cathedral and market square, governed by guilds and charters. Their tight form reflects the need to stay inside defensive walls."},
+{t:"Evolution of Cities", topic:"6.1", tier:"plus", a:"17 Evolution of Cities.mp3",
+ d:"Cities evolved from ancient religious-administrative centers to Greek and Roman civic cities, medieval walled towns, mercantile and colonial ports, dense industrial cities, and today's decentralized, globally networked metros — each stage shaped by its era's dominant transport and production technology."},
+{t:"Exurbanite", topic:"6.2", tier:"core", a:"18 Exurbanite.mp3",
+ d:"A resident of the exurbs — the semi-rural ring beyond the continuous suburbs — usually affluent, seeking big lots and rural amenities while staying tied to the metro economy through long commutes or telework."},
+{t:"Gateway Cities", topic:"6.1", tier:"plus", a:"19 Gateway Cities.mp3",
+ d:"Cities at critical entry or break-of-bulk points that act as portals between regions, controlling flows of goods, people, and ideas — think St. Louis, Singapore, or immigrant-era New York. Their growth flows from situation: the hinge between a hinterland and the wider world."},
+{t:"Gentrification", topic:"6.10", tier:"core", a:"20 Gentrification.mp3",
+ d:"The movement of higher-income residents and investment into a deteriorated inner-city neighborhood, raising property values, rents, and taxes. It upgrades buildings and the tax base while frequently displacing long-standing lower-income residents."},
+{t:"Ghettoization", topic:"6.10", tier:"plus", a:"21 Ghettoization.mp3",
+ d:"The concentration of a minority group in a disinvested urban district through external constraint — restrictive covenants, redlining, blockbusting, discriminatory lending — rather than free choice, cutting residents off from capital, services, and opportunity."},
+{t:"Global (World) Cities", topic:"6.3", tier:"core", a:"22 Global Cities.mp3",
+ d:"Command-and-control centers of the world economy — concentrating corporate headquarters, financial markets, producer services, and media. London, New York, and Tokyo top the tier; influence is measured by connectivity to global flows, not population size."},
+{t:"Greenbelts", topic:"6.8", tier:"core", a:"23 Greenbelts.mp3",
+ d:"A ring of protected open space, farmland, or parkland maintained around a city to contain sprawl and preserve land — London's is the classic case. Critics note greenbelts can push development beyond the belt and raise housing prices inside it."},
+{t:"Industrial Revolution and Urbanism", topic:"6.1", tier:"plus", a:"24 Industrial Revolution and Urbanism.mp3",
+ d:"Factory production concentrated labor, power, and transport in cities, triggering mass rural-to-urban migration and explosive urban growth. The resulting overcrowding and sanitation crises gave birth to modern urban planning, zoning, and public health reform."},
+{t:"Inner City Decay", topic:"6.10", tier:"plus", a:"25 Inner City Decay.mp3",
+ d:"The physical deterioration and economic decline of older central-city neighborhoods — abandoned buildings, failing infrastructure, eroded tax bases — driven by deindustrialization, suburbanization of jobs and residents, and disinvestment practices like redlining."},
+{t:"Invasion and Succession", topic:"6.5", tier:"plus", a:"26 Invasion and Succession.mp3",
+ d:"The Chicago School's ecological analogy for neighborhood change: one social or ethnic group gradually moves into an area (invasion) and eventually replaces the prior group as dominant (succession), pushing groups outward through Burgess's rings over time."},
+{t:"Islamic Cities", topic:"6.2", tier:"plus", a:"27 Islamic Cities.mp3",
+ d:"Organized around a central congregational mosque and adjacent suq (bazaar), with a citadel for defense and a maze of narrow, winding streets and cul-de-sacs maximizing privacy. Housing faces inward around courtyards behind largely blank walls."},
+{t:"Latin American Cities", topic:"6.5", tier:"core", a:"28 Latin American Cities.mp3",
+ d:"Combine a colonial plaza-and-grid core with explosive 20th-century growth from rural-to-urban migration. Wealth concentrates in the center and along a spine from the CBD, while the poorest live in peripheral squatter settlements — the reverse of the U.S. pattern."},
+{t:"Latin American City Structure (Griffin-Ford Model)", topic:"6.5", tier:"core", a:"29 Latin American City Structure.mp3",
+ d:"A CBD fusing colonial plaza market and modern core, an elite commercial spine ending in an elite sector, then rings of declining quality — mature zone, zone of in-situ accretion, peripheral squatter settlements — plus a disamenity sector on the worst land. Its signature: housing quality DECREASES with distance from the center."},
+{t:"Medieval Cities", topic:"6.2", tier:"plus", a:"30 Medieval Cities.mp3",
+ d:"Compact walled European cities (roughly 900–1400 CE) with high-density housing, narrow winding streets, and skylines of church spires above a central market square — kept small by walls, food supply, and sanitation limits."},
+{t:"Megacities", topic:"6.2", tier:"core", a:"31 Megacities.mp3",
+ d:"Metropolitan areas with populations over 10 million. Most 21st-century megacities — Delhi, Dhaka, Lagos, São Paulo — are in the periphery and semi-periphery, where growth often outpaces housing, sanitation, and jobs."},
+{t:"Modern Architecture", topic:"6.6", tier:"plus", a:"32 Modern Architecture.mp3",
+ d:"Early-to-mid-20th-century style rejecting ornament for functionalism, clean geometry, and steel-glass-concrete — the International Style skyscraper and tower-in-a-park superblocks. Its legacy spans the corporate glass tower and the criticized postwar housing project."},
+{t:"Network Cities", topic:"6.3", tier:"plus", a:"33 Network Cities.mp3",
+ d:"Sets of once-independent cities functionally integrated by high-speed transport and telecommunications, cooperating and specializing rather than duplicating functions. The Dutch Randstad is the classic polycentric example."},
+{t:"New Urbanism", topic:"6.8", tier:"core", a:"34 New Urbanism.mp3",
+ d:"A 1980s–90s design movement for walkable, mixed-use, higher-density neighborhoods with street grids, front porches, transit access, and a defined center — an explicit reaction against sprawl. Critics call its projects expensive, exclusive, and nostalgic."},
+{t:"Origin of Cities", topic:"6.1", tier:"core", a:"35 Origin of Cities.mp3",
+ d:"The first cities arose around 3500 BCE in agricultural hearths — Mesopotamia, the Nile, the Indus, the Huang He, Mesoamerica — once farm surplus freed priests, artisans, soldiers, and administrators from field work. Early functions were religious and administrative."},
+{t:"Postmodern Architecture", topic:"6.6", tier:"plus", a:"36 Postmodern Architecture.mp3",
+ d:"From the 1970s, a reaction against modernist austerity that reintroduced ornament, color, historical reference, and playfulness — associated in urban form with festival marketplaces and spectacle-oriented mixed-use projects."},
+{t:"Primate Cities", topic:"6.4", tier:"core", a:"37 Primate Cities.mp3",
+ d:"A city at least twice the size of its country's second city and 'exceptionally expressive' of national culture (Mark Jefferson) — Paris, Bangkok, Mexico City. Primacy is common where political and economic power is highly centralized, and it can concentrate services far from most citizens."},
+{t:"Rank-Size Rule", topic:"6.4", tier:"core", a:"38 Rank-Size Rule.mp3",
+ d:"The nth-largest city in a country is 1/n the population of the largest: second city half, third city one-third. It describes a balanced urban hierarchy (approximated by the U.S. and Germany) — the direct opposite of primacy."},
+{t:"Redlining", topic:"6.10", tier:"core", a:"39 Redlining.mp3",
+ d:"The 1930s practice — institutionalized by the federal Home Owners' Loan Corporation and adopted by banks — of grading neighborhoods by 'lending risk' and refusing mortgages in red-outlined areas, overwhelmingly Black and immigrant ones. The disinvestment and wealth gaps it caused persist decades after it became illegal in 1968."},
+{t:"Residential Segregation", topic:"6.10", tier:"core", a:"40 Residential Segregation.mp3",
+ d:"The degree to which racial, ethnic, or class groups live apart within a metro. In the U.S. it was produced mainly by structural mechanisms — covenants, redlining, blockbusting, exclusionary zoning — and it shapes unequal access to schools, jobs, and services."},
+{t:"Rural-to-Urban Migration", topic:"6.1", tier:"core", a:"41 Rural to Urban Migration.mp3",
+ d:"Movement from countryside to city, pushed by farm mechanization and rural poverty and pulled by perceived jobs, education, and services. It is the main engine of urbanization in the developing world and often outruns formal housing, producing squatter settlements."},
+{t:"Squatter Settlements", topic:"6.10", tier:"core", a:"42 Squatter Settlements.mp3",
+ d:"Unplanned residential areas built by residents on land they do not legally own, usually on the periphery or hazardous sites of fast-growing developing-world cities — known as favelas, barriadas, bustees, or shantytowns."},
+{t:"Squatter Settlements: Characteristics", topic:"6.10", tier:"plus", a:"43 Squatter Settlements - Characteristics.mp3",
+ d:"Self-built housing of improvised materials, very high density, insecure land tenure, and minimal piped water, sewerage, or electricity. Over time many are incrementally upgraded by residents (in-situ accretion) and may win legal recognition and infrastructure."},
+{t:"Suburbanization", topic:"6.1", tier:"core", a:"44 Suburbanization.mp3",
+ d:"The outward shift of population and economic activity from the central city into lower-density surroundings — driven in the U.S. by the automobile, the 1956 Interstate Highway Act, FHA/VA mortgages, cheap peripheral land, and white flight. It hollowed out central-city tax bases."},
+{t:"Transportation and Urban Form", topic:"6.1", tier:"core", a:"45 Transportation and Urban Form.mp3",
+ d:"Each era's dominant transport technology sets city shape: walking cities were compact and round, streetcars stretched cities into star-shaped corridors, and the automobile filled the gaps and enabled dispersed sprawl and edge cities. Accessibility sets land value, and land value sets land use."},
+{t:"Urban Ecology", topic:"6.5", tier:"plus", a:"46 Urban Ecology.mp3",
+ d:"The Chicago School's approach (Park, Burgess, McKenzie, 1920s) treating neighborhoods as 'natural areas' whose populations compete for space through invasion and succession — the intellectual foundation of the concentric zone model."},
+{t:"Urban Geography", topic:"6.1", tier:"plus", a:"47 Urban Geography.mp3",
+ d:"The subfield studying the location, structure, and functions of cities at two scales: the system of cities (why cities are sized and spaced as they are) and the city as a system (internal land use and social patterns)."},
+{t:"Urban Growth Boundary", topic:"6.11", tier:"core", a:"48 Urban Growth Boundary.mp3",
+ d:"A legally designated line beyond which urban-density development is prohibited, forcing infill and higher density inside while protecting farmland outside. Portland, Oregon's is the best-known U.S. example; critics say UGBs can constrain housing supply and raise prices."},
+{t:"Urban Growth: Current Global Patterns", topic:"6.2", tier:"core", a:"49 Urban Growth - Current Global Patterns.mp3",
+ d:"Over half of humanity is now urban, but unevenly: core countries are 75–85% urban and growing slowly, while Asia and especially Africa account for nearly all projected growth — much of it in megacities and secondary cities where informal settlement outruns infrastructure."},
+{t:"Urban Heat Island", topic:"6.11", tier:"plus", a:"50 Urban Heat Island.mp3",
+ d:"Built-up areas run several degrees hotter than surrounding countryside, especially at night — dark impervious surfaces absorb and re-radiate heat, vegetation loss cuts evaporative cooling, and street canyons trap radiation and waste heat."},
+{t:"Urban Models", topic:"6.5", tier:"core", a:"51 Urban Models.mp3",
+ d:"Simplified theoretical representations of how land use and social groups arrange themselves inside cities — rings, wedges, nuclei, or suburban pods. Most were derived from specific cities in specific eras, so each is a heuristic to be tested, not a map to be memorized."},
+{t:"Burgess Concentric Zone Model", topic:"6.5", tier:"core", a:"52 Urban Models - Burgess' Concentric Zone.mp3",
+ d:"Burgess (1925) modeled Chicago as five rings growing outward from the CBD: CBD, zone in transition, working-class homes, better residences, commuter zone. Its signature claim: social status RISES with distance from the center, and each ring invades the next as the city grows."},
+{t:"Hoyt Sector Model", topic:"6.5", tier:"core", a:"53 Urban Models - Hoyt's Sector Model.mp3",
+ d:"Hoyt (1939) argued cities grow in pie-shaped wedges radiating from the CBD along transportation corridors — industry follows rail and rivers while high-rent housing extends outward as a continuous corridor. Direction, not just distance, determines land use."},
+{t:"Harris-Ullman Multiple Nuclei Model", topic:"6.5", tier:"core", a:"54 Urban Models - Harris-Ullman's Multiple Nuclei Model.mp3",
+ d:"Harris and Ullman (1945) proposed cities organize around several independent nuclei — CBD, university, port, airport, industrial park — each attracting compatible uses and repelling incompatible ones. Its key insight is polycentricity: the automobile freed activity from the single core."},
+{t:"Urban Planning", topic:"6.8", tier:"plus", a:"55 Urban Planning.mp3",
+ d:"The deliberate design and regulation of land use, transportation, infrastructure, and public space to serve social, economic, and environmental goals — using zoning, building codes, comprehensive plans, growth boundaries, and public investment."},
+{t:"Urban Realms Model", topic:"6.5", tier:"plus", a:"56 Urban Realms Model.mp3",
+ d:"Vance's model (1964) of the metropolis as several semi-independent realms, each anchored by its own suburban downtown and self-sufficient for daily needs. Unlike multiple nuclei, realms are large freeway-defined regions whose residents rarely need the old CBD at all."},
+{t:"Urban Revitalization", topic:"6.10", tier:"core", a:"57 Urban Revitalization.mp3",
+ d:"Deliberate public or public-private effort to restore declining urban areas through infrastructure investment, preservation, tax incentives, and redevelopment. Unlike market-driven gentrification it is policy-driven — but it can still trigger displacement."},
+{t:"Urban Sprawl", topic:"6.11", tier:"core", a:"58 Urban Sprawl.mp3",
+ d:"Unplanned, low-density, automobile-dependent outward spread of development — single-use zoning, cul-de-sac subdivisions, strip commercial corridors. Costs include farmland loss, long commutes, higher per-capita infrastructure and energy use, and more emissions."},
+{t:"Yuppies, SINKs, and DINKs", topic:"6.10", tier:"plus", a:"59 Yuppies, SINKS, and DINKS.mp3",
+ d:"Labels for affluent, often childless households — young urban professionals, single income no kids, double income no kids — whose disposable income and taste for urban amenities make them the key market driving downtown condos and gentrification."},
+{t:"Zone in Transition", topic:"6.5", tier:"core", a:"60 Zone in Transition.mp3",
+ d:"Burgess's ring just outside the CBD: light industry, warehousing, and deteriorating subdivided housing occupied by the poorest and newest arrivals. Owners let buildings decay while speculating that the expanding CBD will absorb the land — producing chronic disinvestment and turnover."},
+/* CED-required concepts not in the recorded glossary (no audio) */
+{t:"Bid-Rent Theory", topic:"6.5", tier:"core", a:null,
+ d:"Land price and rent decline with distance from the CBD because accessibility declines; the users who profit most from access (commerce) outbid others for central land, pushing housing outward and building the density gradient of the city."},
+{t:"Galactic City Model", topic:"6.5", tier:"core", a:null,
+ d:"The modern automobile-era North American model: an original downtown orbited by suburban residential areas, business nodes, and edge cities, all tied together by a beltway or ring road — the spatial expression of decentralization and leapfrog development."},
+{t:"Boomburb", topic:"6.2", tier:"core", a:null,
+ d:"A rapidly growing suburban municipality with more than 100,000 residents that still lacks a dense urban core — a signature land-use form created by decentralization and sprawl."},
+{t:"Metacity", topic:"6.2", tier:"core", a:null,
+ d:"A vast continuous urban agglomeration of more than 20 million people — beyond megacity scale. Like megacities, metacities are increasingly a phenomenon of the periphery and semi-periphery."},
+{t:"Gravity Model", topic:"6.4", tier:"core", a:null,
+ d:"Predicts interaction between two cities as proportional to their populations and inversely related to the distance between them: population attracts, distance repels. Used to forecast flows of commuters, shoppers, migrants, and information."},
+{t:"Transit-Oriented Development (TOD)", topic:"6.8", tier:"core", a:null,
+ d:"Building dense, walkable, mixed-use communities directly around mass-transit stops so daily life can run on rail and foot rather than the automobile — a flagship smart-growth practice."},
+{t:"Zoning", topic:"6.6", tier:"core", a:null,
+ d:"Local government regulation dividing a city into districts with rules about allowed land uses and densities. Zoning shapes the built landscape — and exclusionary versions (large-lot, single-family-only) have been used to price out lower-income households."},
+{t:"Infilling", topic:"6.6", tier:"core", a:null,
+ d:"Developing vacant or underused parcels inside the existing built-up area instead of expanding at the edge — raising density, recycling land, and reflecting a city's cycles of development."},
+{t:"Infrastructure", topic:"6.7", tier:"core", a:null,
+ d:"The physical systems a city runs on — roads, transit, water, sewers, power, broadband. Its location and quality directly shape spatial patterns of economic and social development: good infrastructure connects people to opportunity; poor infrastructure isolates them."},
+{t:"Quantitative vs. Qualitative Urban Data", topic:"6.9", tier:"core", a:null,
+ d:"Quantitative data (census counts, surveys) measure changes in urban population size and composition — where to put a school or fire station. Qualitative data (field studies, interviews, narratives) capture how residents feel about changes like gentrification. Geographers need both."},
+{t:"Inclusionary Zoning", topic:"6.10", tier:"core", a:null,
+ d:"Policies requiring or incentivizing developers to include below-market affordable units in new housing projects — a policy response to affordability crises and displacement pressure in changing neighborhoods."},
+{t:"Disamenity Zone", topic:"6.10", tier:"core", a:null,
+ d:"The most unfavorable, poorly serviced land in a city — steep ravines, floodplains, land beside rail lines or industry — often occupied by the very poor and, in Latin American cities, forming a distinct high-poverty sector cutting across the rings."},
+{t:"Land Tenure", topic:"6.10", tier:"core", a:null,
+ d:"The legal right to occupy and use land. Insecure tenure defines squatter settlements: without title, residents risk eviction and cannot borrow against their homes, so granting tenure is a key step in settlement upgrading."},
+{t:"Brownfield Remediation", topic:"6.11", tier:"core", a:null,
+ d:"Cleaning up and redeveloping abandoned, contaminated industrial or commercial sites — turning liabilities like old factories and rail yards into housing, parks, or businesses, and recycling urban land instead of consuming greenfields."}
+],
+
+VIDEOS: [
+{file:"videos/AP Human Geo Unit 6.mp4", title:"Video 1 · Unit 6 Decoded: The Curriculum Map",
+ blurb:"A guided flyover of the whole unit: why Unit 6 carries 12–17% of the exam, how its 11 topics cluster into the PSO, IMP, and SPS big ideas, and where the pedagogical mountains — like seven internal city models — actually are.",
+ quiz:[
+  {q:"According to the video, what share of the AP exam does Unit 6 carry?", o:["8–10%","12–17%","20–25%","5–7%"], a:1},
+  {q:"How many class periods does the College Board suggest for Unit 6?", o:["9–10","12–13","19–20","25–30"], a:2},
+  {q:"Which set correctly matches the unit's three big-idea codes?", o:["PSO = political space organization; IMP = imports; SPS = spatial science","PSO = patterns and spatial organization; IMP = impacts and interactions; SPS = spatial patterns and societal change","PSO = population and settlement origins; IMP = infrastructure and models; SPS = sustainability","PSO = place, scale, order; IMP = impact mapping; SPS = site, place, situation"], a:1},
+  {q:"The video stresses that megacities and metacities are increasingly located:", o:["In core countries of Europe","In countries of the periphery and semi-periphery","Only in North America","Along the Arctic coastlines"], a:1},
+  {q:"What 'pedagogical mountain' does the presenter highlight for Topic 6.5?", o:["Memorizing 50 capital cities","Teaching seven different internal city models","Calculating population density by hand","Drawing hexagons freehand"], a:1},
+  {q:"Why does the video say urban problems are so hard to solve politically?", o:["City governments have unlimited power","Government institutions are fragmented across state, county, city, and neighborhood levels","Urban residents rarely vote","The federal government forbids regional planning"], a:1},
+  {q:"Which set of responses to urban challenges does the video list?", o:["Regional planning, brownfield remediation, urban growth boundaries, farmland protection","Building more highways, wider parking lots, taller fences","Privatizing all city services","Banning migration to cities"], a:0}
+ ]},
+{file:"videos/(Content)_Unit_6__Urban_Land-Use.mp4", title:"Video 2 · Decoding Urban Land-Use",
+ blurb:"The content deep-dive: rank-size vs. primate cities, Christaller's hexagons, the gravity model, Burgess vs. Hoyt vs. the galactic city, and why you need both census numbers and human narratives to read a neighborhood.",
+ quiz:[
+  {q:"According to the rank-size rule as stated in the video, the nth-largest city will be:", o:["Twice the size of the largest city","Exactly one-nth the size of the largest city","The same size as every other city","One-half the size of the smallest city"], a:1},
+  {q:"Which city does the video use as the perfect example of a primate city?", o:["New York","Mexico City","Berlin","Toronto"], a:1},
+  {q:"In central place theory, 'threshold' means:", o:["The maximum distance people will travel for a service","The minimum number of people needed to support a service","The height of the tallest building downtown","The number of hexagons in a market area"], a:1},
+  {q:"The video's memorable example of a service with a huge RANGE is:", o:["A mediocre cup of coffee","Specialized open-heart surgery","A gas station","A mailbox"], a:1},
+  {q:"How does the video describe Burgess's 1920s concentric zone model?", o:["City growth compared to the rings of a tree","Wedges tracking railway lines","Independent nuclei around an airport","Hexagonal market areas"], a:0},
+  {q:"In the galactic city model, what ties the downtown, suburbs, business nodes, and edge cities together?", o:["A subway loop","A massive beltway or ring road","A river","A greenbelt"], a:1},
+  {q:"Per the video, what does QUALITATIVE data uniquely reveal about a neighborhood?", o:["Exactly where to put a new fire station","How the community actually feels about changes like gentrification","The median income to the dollar","The precise population count"], a:1}
+ ]}
+],
+
+stage1: {
+ target: "I can define the essential vocabulary of urbanization, identify the classic urban models and their signature features, and recognize the processes, hierarchies, and challenges that shape cities.",
+ blurb: "Flashcards with your recorded audio, a 60-second blitz, the Urban Model Lineup, sorting rounds, and Odd One Out — stock your urban field kit.",
+ lineup: {
+  title:"Urban Model Lineup", icon:"🏗️",
+  intro:"Five suspects, five blueprints. Match each classic urban model to the structure and signature feature that gives it away. A clean run (≤1 miss) earns the stamp.",
+  items:[
+   {p:"Burgess concentric zone", props:"Five uniform rings growing outward from the CBD; social status RISES with distance from the center", use:"Based on 1920s Chicago — invasion and succession push each ring outward"},
+   {p:"Hoyt sector", props:"Pie-shaped wedges radiating from the CBD along transportation corridors; land uses keep their character outward along each wedge", use:"High-rent housing stretches as a continuous corridor from the old elite core (1939)"},
+   {p:"Harris-Ullman multiple nuclei", props:"No single center: several independent nodes — CBD, university, port, industrial park — each attracting compatible uses", use:"Polycentric — the automobile freed activities from the core (1945)"},
+   {p:"Galactic city / urban realms", props:"An old downtown orbited by edge cities, suburban business nodes, and semi-independent realms, all stitched together by a beltway", use:"The decentralized automobile metropolis — leapfrog development and boomburbs"},
+   {p:"Latin American (Griffin-Ford)", props:"Colonial plaza CBD with an elite commercial spine, rings of DECLINING housing quality outward, squatter settlements on the periphery", use:"Plus a disamenity sector along ravines and rail lines — the reverse of the U.S. status gradient"}
+  ]
+ },
+ sortRounds: [
+  {title:"Whose vocabulary is it? (Burgess / Hoyt / Polycentric)", bins:["Burgess concentric zone","Hoyt sector","Multiple nuclei / galactic"], items:[
+   ["Zone in transition",0],["High-rent corridor along the old streetcar line",1],["Edge city at a beltway interchange",2],
+   ["Commuter zone as the outermost ring",0],["Industrial wedge following the river and rail",1],["Airport-anchored office and hotel node",2],
+   ["Invasion and succession between rings",0],["Elite housing extending outward from the original core in one direction",1],["Boomburb with no dense center",2]]},
+  {title:"Which city era?", bins:["Pre-industrial city","Industrial city","Post-industrial / galactic city"], items:[
+   ["Walled core with cathedral and market square",0],["Factories and tenements crowd the rail yards",1],["Edge cities bloom at freeway interchanges",2],
+   ["Guild-run market town of a few thousand",0],["Streetcar suburbs stretch along the lines in a star shape",1],["Telecommuting exurbanites on five-acre lots",2],
+   ["Mosque and suq at the heart of a maze of narrow lanes",0],["Mass rural-to-urban migration to mill jobs",1],["Leapfrog subdivisions jump past the city edge",2]]},
+  {title:"Urban hierarchy: which concept?", bins:["Rank-size rule","Primate city","Central place theory"], items:[
+   ["The 4th-largest city is one-fourth the size of the largest",0],["Bangkok utterly dwarfs every other Thai city",1],["Hexagonal market areas tile the landscape",2],
+   ["Threshold and range decide where services locate",2],["The U.S. urban system forms smooth descending stairs on a graph",0],["Paris is 'exceptionally expressive' of national culture",1],
+   ["Hamlets, villages, towns, and cities nest in a hierarchy",2],["Mexico City holds more than twice the second city's population",1]]},
+  {title:"Urban challenge or policy response?", bins:["Urban challenge","Policy response"], items:[
+   ["Redlining's legacy of neighborhood disinvestment",0],["Inclusionary zoning requiring affordable units",1],["Squatter settlements without secure land tenure",0],
+   ["Brownfield remediation of an old factory site",1],["Urban heat island effect downtown",0],["Farmland protection policies at the metro edge",1],
+   ["Rising rents displacing long-time residents",0],["Regional planning across municipal boundaries",1]]}
+ ],
+ oddSets: [
+  {items:["CBD","Zone in transition","Commuter zone","Edge city"], odd:3, why:"CBD, zone in transition, and commuter zone are Burgess rings; an edge city belongs to the decentralized galactic city model."},
+  {items:["Redlining","Blockbusting","Restrictive covenants","Inclusionary zoning"], odd:3, why:"The first three are discriminatory housing practices; inclusionary zoning is a policy RESPONSE that requires affordable units."},
+  {items:["Favela","Barriada","Bustee","Boomburb"], odd:3, why:"Favela, barriada, and bustee are regional names for squatter settlements; a boomburb is a fast-growing, affluent suburb of 100,000+."},
+  {items:["Threshold","Range","Hexagonal market areas","Zone in transition"], odd:3, why:"Threshold, range, and hexagons are central place theory (city systems); the zone in transition is internal structure (Burgess)."},
+  {items:["Greenbelt","Urban growth boundary","Leapfrog development","Farmland protection"], odd:2, why:"Greenbelts, UGBs, and farmland protection CONTAIN sprawl; leapfrog development is a symptom of it — jumping past the city edge."},
+  {items:["Mexico City","Bangkok","Paris","New York"], odd:3, why:"Mexico City, Bangkok, and Paris are primate cities; New York sits atop a rank-size hierarchy — Los Angeles is roughly half its size."},
+  {items:["Concentric zone model","Sector model","Multiple nuclei model","Rank-size rule"], odd:3, why:"The first three explain the INTERNAL structure of a city; the rank-size rule describes the system OF cities."},
+  {items:["Gentrification","Urban renewal","Urban revitalization","Ghettoization"], odd:3, why:"The first three bring investment and upgrading (with displacement risks); ghettoization is externally imposed concentration and disinvestment."},
+  {items:["Urban heat island","Impervious surfaces","Stormwater runoff","Inclusionary zoning"], odd:3, why:"The first three are environmental consequences of urbanization; inclusionary zoning is a housing-affordability policy."},
+  {items:["Walkability","Mixed land use","Transit-oriented development","Single-use zoning"], odd:3, why:"Walkability, mixed use, and TOD are smart-growth practices; single-use zoning separates uses and fuels automobile-dependent sprawl."},
+  {items:["Mesopotamia","Nile Valley","Indus Valley","The Randstad"], odd:3, why:"The first three are ancient urban hearths (~3500 BCE); the Randstad is a modern Dutch network of polycentric cities."},
+  {items:["Census tract counts","Median income tables","Survey population data","Interviews about displacement"], odd:3, why:"The first three are quantitative data; resident interviews are qualitative — they capture attitudes, not numbers."}
+ ]
+},
+
+stage2: {
+ target: "I can apply urban concepts and models to real city scenarios — classifying structures, diagnosing processes, and choosing the policy or theory that fits.",
+ blurb: "Serve as City Hall's consultant, classify mystery cities by model, call sprawl vs. smart growth, and defend short answers before the cold AI reader.",
+ scenarios: {
+  title:"City Hall Consultant", icon:"🏛️", intro:"The mayor's office keeps calling. For each situation, name the concept or policy that actually applies — one best answer per case.",
+  bank:[
+   {sc:"Investors are buying cheap rowhouses near downtown Harborview, renovating them into lofts. Rents have doubled in five years and long-time working-class renters are leaving. What process is underway?",
+    opts:["Blockbusting","Gentrification","Redlining","Suburbanization"], ans:1,
+    why:"Higher-income residents and capital flowing INTO a deteriorated inner-city neighborhood, raising values and displacing renters, is gentrification. Blockbusting and redlining push value DOWN; suburbanization moves people outward."},
+   {sc:"A 1937 city map graded the Fairfield district 'D — hazardous' for lenders. Today Fairfield still shows the metro's lowest homeownership and household wealth. What best explains the persistence?",
+    opts:["The legacy of redlining","Central place theory","The rank-size rule","New Urbanism"], ans:0,
+    why:"HOLC 'D' grades cut neighborhoods off from mortgage credit for decades. Blocked homeownership meant blocked wealth-building — a disinvestment legacy that outlives the practice itself."},
+   {sc:"Just outside the CBD sits a ring of warehouses and subdivided, decaying apartments with high turnover. Landlords do minimal repairs, betting downtown will expand onto their lots. Which concept describes this district?",
+    opts:["Commuter zone","Zone in transition","Edge city","Greenbelt"], ans:1,
+    why:"Speculative neglect beside an expanding CBD is the textbook zone in transition from Burgess's model — 'in transition' because owners await profitable absorption by downtown."},
+   {sc:"On Lima's periphery, thousands of families have built homes on land they don't own. The UN consultant recommends granting legal titles and gradually extending water and power lines. What approach is this?",
+    opts:["Slum clearance and relocation","In-situ squatter settlement upgrading via secure land tenure","Exclusionary zoning","Blockbusting"], ans:1,
+    why:"Granting tenure plus incremental infrastructure lets residents invest safely in homes they already built — upgrading in place, the strategy behind formalizing in-situ accretion."},
+   {sc:"In the Republic of Zenara, the capital holds 9 million people; the second city holds barely 1 million. Hospitals, universities, and jobs all cluster in the capital. What is Zenara's core problem?",
+    opts:["It follows the rank-size rule too closely","Urban primacy concentrating services far from most citizens","Too many edge cities","An overly strict urban growth boundary"], ans:1,
+    why:"A city many times the size of the second city is a primate city. Primacy concentrates services and opportunity, making access harder for people elsewhere — the video's Mexico City point."},
+   {sc:"A hospital chain asks where a pediatric heart-surgery center could survive. You reply: 'Only the metro of 2 million — a specialized service needs a huge minimum market, and families will travel hours for it.' Which theory are you using?",
+    opts:["Bid-rent theory","Central place theory (threshold and range)","The gravity model","The concentric zone model"], ans:1,
+    why:"Threshold (minimum population to support a service) and range (distance people will travel) are central place theory — high-order services locate only in high-order central places."},
+   {sc:"A developer proposes five-story apartments over shops, a plaza, and offices — all wrapped around the new light-rail station, with reduced parking. What is this proposal?",
+    opts:["Transit-oriented development","Leapfrog development","An exurb","A disamenity zone"], ans:0,
+    why:"Dense, mixed-use, walkable building centered on a mass-transit stop is TOD — a flagship smart-growth design initiative."},
+   {sc:"A proposed bus rapid transit line would cross 14 municipalities, 3 counties, and 2 transit districts — and has stalled for a decade because no one can agree. What concept explains the gridlock?",
+    opts:["Distance decay","Functional and geographic fragmentation of government","The gravity model","Invasion and succession"], ans:1,
+    why:"When authority is dispersed across state, county, city, and neighborhood institutions, no single body can act — the CED's fragmentation challenge, best answered by regional planning."}
+  ],
+  aiPrompt:"Invent ONE fresh 'City Hall Consultant' scenario for AP Human Geography Unit 6: a short, vivid situation in a fictional city where exactly one urban concept or policy applies (e.g., gentrification, redlining legacy, zone in transition, squatter settlement upgrading, primate city, central place theory, TOD, government fragmentation, inclusionary zoning, urban growth boundary). Offer four plausible concept choices."
+ },
+ classifier: {
+  title:"Model Match: Mystery Cities", icon:"🔍", intro:"Read each city vignette and identify which classic urban model best fits the description.",
+  labels:["Concentric zone","Sector","Multiple nuclei","Latin American"],
+  bank:[
+   {r:"Social status rises steadily with every mile from downtown; the poorest residents crowd deteriorating housing just outside the CBD.", a:0,
+    why:"Status INCREASING with distance from the center is Burgess's signature claim — rings from zone in transition out to the commuter zone."},
+   {r:"High-income housing forms one continuous corridor from downtown along the old streetcar line all the way to the city's edge.", a:1,
+    why:"A wedge of consistent land use stretching outward along a transportation corridor is Hoyt's sector model — direction matters, not just distance."},
+   {r:"The city grew up around a port, a university district, and an industrial park — each with its own center, workers, and orbit of businesses.", a:2,
+    why:"Several independent nuclei each attracting compatible uses is Harris-Ullman polycentricity — no single center organizes everything."},
+   {r:"A commercial spine of offices and malls runs from the colonial plaza to an elite residential sector, while self-built settlements ring the periphery.", a:3,
+    why:"Plaza core + elite spine + peripheral squatter settlements is the Griffin-Ford Latin American model."},
+   {r:"Heavy industry follows the river valley in a wedge, and working-class housing hugs the same wedge just downwind of the smokestacks.", a:1,
+    why:"Industry tracking a linear corridor (river/rail) with associated housing in the same wedge is sector logic."},
+   {r:"Each immigrant generation arrives in cheap subdivided housing near the core, then moves one ring outward as incomes rise, replaced by newer arrivals.", a:0,
+    why:"Invasion and succession moving groups outward ring by ring is the engine of the concentric zone model."},
+   {r:"Housing quality steadily DECREASES with distance from the center, and the deepest poverty runs along a ravine crossing several rings.", a:3,
+    why:"A reversed status gradient (elite center, poor periphery) plus a disamenity sector on hazardous land is distinctly Latin American / Griffin-Ford."},
+   {r:"Car dealerships cluster on one strip, medical offices ring the hospital, and heavy industry sits far from the elite neighborhoods it would repel.", a:2,
+    why:"Compatible uses attracting each other and incompatible uses repelling is the sorting mechanism of multiple nuclei."},
+   {r:"Planners describe the city as a tree trunk: uniform rings of growth, each one expanding into the next as the city ages outward.", a:0,
+    why:"Uniform outward rings — the tree-ring analogy from the video — is pure Burgess."},
+   {r:"Surrounding the mature inner neighborhoods lies a zone of self-built homes being gradually improved, brick by brick, as families gain resources.", a:3,
+    why:"The zone of in-situ accretion — incremental self-upgrading between the mature zone and the newest squatter periphery — is a Griffin-Ford hallmark."},
+   {r:"An airport on the metro edge has attracted hotels, logistics warehouses, and office parks until it functions as a second downtown.", a:2,
+    why:"An outlying node growing into an independent business center is multiple-nuclei (and its galactic descendant, the edge city)."},
+   {r:"The city's founding families built on the breezy high ground west of downtown, and ever since, each generation of wealth has pushed the same corridor farther west.", a:1,
+    why:"Elite housing extending outward along one persistent directional axis from the original high-status core is Hoyt's key observation."}
+  ],
+  aiPrompt:"Invent ONE new mystery-city vignette (2-3 sentences) describing the internal spatial structure of a fictional city that clearly fits exactly one of: Burgess concentric zone, Hoyt sector, Harris-Ullman multiple nuclei, or the Latin American (Griffin-Ford) model. Do not name the model in the vignette."
+ },
+ binary: {
+  title:"Sprawl or Smart Growth?", icon:"🌱", intro:"Rapid-fire judgment: is each feature a symptom of automobile-age sprawl, or a tool of the smart-growth / New Urbanism counterattack?",
+  choices:["Urban sprawl symptom","Smart-growth / New Urbanism tool"],
+  bank:[
+   {ev:"A protected greenbelt of farms and parkland encircles the city, and development stops at its edge.", a:1,
+    why:"Greenbelts are a classic smart-growth containment tool — London's is the canonical case — though critics note they can raise prices inside the belt."},
+   {ev:"A new subdivision of cul-de-sacs, all single-family homes, reachable only by car from a collector road.", a:0,
+    why:"Single-use zoning, dead-end streets, and total car dependence are the anatomy of sprawl."},
+   {ev:"Apartments above shops and cafés, built directly around a new light-rail stop with minimal parking.", a:1,
+    why:"Mixed-use transit-oriented development is smart growth's flagship: density plus walkability plus transit."},
+   {ev:"A drive-through strip mall stretches along the arterial road behind an ocean of surface parking.", a:0,
+    why:"Strip commercial corridors designed for the windshield, not the pedestrian, are a signature sprawl landscape."},
+   {ev:"The state legislature draws a legal line around the metro: urban-density building is prohibited beyond it.", a:1,
+    why:"That is an urban growth boundary — Portland's tool for forcing infill and protecting farmland (with the housing-cost criticism attached)."},
+   {ev:"Developers skip past the city's edge to build a new community on cheap farmland five miles beyond the last subdivision.", a:0,
+    why:"Leapfrog development is sprawl in motion — it strands infrastructure gaps and consumes rural land, spawning exurbs and boomburbs."},
+   {ev:"A neighborhood is rebuilt on a fine-grained street grid: narrow walkable blocks, front porches, corner stores, a defined center.", a:1,
+    why:"Grids, porches, mixed uses, and a walkable center are the New Urbanist playbook — an explicit reaction against sprawl."},
+   {ev:"The highway department adds two more lanes so commuters can reach new five-acre-lot estates 40 miles out.", a:0,
+    why:"Highway widening in service of ever-farther low-density commuting subsidizes and accelerates sprawl."}
+  ]
+ },
+ sa: [
+  {q:"Using a specific city (real or well-described), explain how BOTH site and situation influenced its origin and growth.",
+   pts:["Correctly distinguishes site (physical characteristics of the place itself) from situation (relative location and connections)","Applies site to the chosen city's origin or function with a concrete feature (harbor, river ford, defensible hill, water supply)","Applies situation to its growth (position on trade routes, relative to other cities or resources) with a concrete connection"], lo:"PSO-6.A"},
+  {q:"Explain the difference between a rank-size urban hierarchy and a primate-city distribution, and give ONE consequence of primacy for access to services.",
+   pts:["States the rank-size rule (nth city = 1/n the largest) or describes its balanced descending hierarchy","States that a primate city is disproportionately large — at least twice the second city — dominating the system","Gives a service-access consequence (services/jobs concentrated in one city, harder access for residents elsewhere, underdeveloped middle ranks)"], lo:"PSO-6.C"},
+  {q:"Use bid-rent theory to explain why the CBD has the tallest buildings but relatively few residents.",
+   pts:["States the bid-rent principle: land value/rent declines with distance from the most accessible point (the CBD)","Explains vertical building: commercial users outbid others for scarce, expensive central land, so they build UP to multiply usable floor space","Explains few residents: most households are outbid for central land and locate outward where land is cheaper"], lo:"PSO-6.D"},
+  {q:"Explain how an urban growth boundary or greenbelt reduces sprawl, AND one criticism of these policies.",
+   pts:["Explains the mechanism: a legal line or protected ring prohibits/blocks outward development, forcing infill and higher density inside","Names a sprawl-reduction benefit (farmland preserved, shorter commutes, efficient infrastructure, walkability)","Gives a valid criticism (constrained housing supply raises prices, possible de facto segregation, development leaps beyond the belt)"], lo:"IMP-6.C/D"},
+  {q:"A council must decide whether a neighborhood is gentrifying. Explain what quantitative data AND qualitative data would each contribute to the answer.",
+   pts:["Names appropriate quantitative evidence (census/survey trends: rents, incomes, home values, demographic composition change)","Names appropriate qualitative evidence (interviews, field observation, narratives revealing residents' attitudes and experiences of displacement)","Explains why both are needed: numbers show the trend's size/direction, narratives show its human meaning and impacts"], lo:"IMP-6.E"},
+  {q:"Define redlining and explain ONE way its effects remain visible in cities today, decades after it was outlawed.",
+   pts:["Defines redlining: 1930s-era grading of neighborhoods for mortgage lending that denied credit to areas with Black/immigrant residents","Explains the causal mechanism: no credit → no home purchases/repairs → disinvestment and blocked wealth-building","Identifies a persistent modern effect (racial wealth gap, lower homeownership, depressed values, segregation, even health/heat disparities) tied back to the practice"], lo:"SPS-6.A"}
+ ]
+},
+
+stage3: {
+ target: "I can analyze urban stimuli — models, maps, and curves — to explain how city structure, urban hierarchies, and neighborhood inequality are produced, and evaluate the models' limits.",
+ blurb: "Two stimulus FRQs graded part-by-part by the cold AP reader, plus a three-stimulus Urban Detective Board with a synthesis capstone.",
+ frqs: [
+  {id:"rings", title:"FRQ 1 · The City of Rings", icon:"🎯",
+   intro:"The diagram shows a classic model of urban structure proposed in 1925 and based on Chicago. Use it, and your knowledge of urban geography, to answer all parts.",
+   stim:{type:"rings", title:"A Model of Urban Land Use (1925)",
+    rings:[{label:"Central Business District", color:"B"},{label:"Zone in transition", color:"R"},{label:"Working-class homes", color:"o"},{label:"Better residences", color:"m"},{label:"Commuter zone", color:"G"}],
+    caption:"Ring 1 = center. The model assumes growth proceeds outward as each ring 'invades' the next."},
+   stimDesc:"A five-ring concentric diagram: 1 CBD at the center, 2 zone in transition, 3 working-class homes, 4 better residences, 5 commuter zone — the Burgess concentric zone model based on 1920s Chicago.",
+   parts:[
+    {k:"A", q:"Identify the model shown and the city on which it was based.", pt:"Burgess concentric zone model (accept 'concentric ring model'), based on Chicago (1920s). Both model and city for the point."},
+    {k:"B", q:"Using bid-rent theory, explain why commercial land uses dominate ring 1.", pt:"Rent/land value peaks at the most accessible point; commercial users profit most from access and outbid all other users for central land, so the CBD is commercial. Needs the declining-rent-with-distance logic, not just 'downtown is expensive.'"},
+    {k:"C", q:"Explain why housing in ring 2 deteriorates even though the land beneath it remains valuable.", pt:"Owners in the zone in transition neglect buildings while speculating that the expanding CBD will absorb the land profitably — so structures decay atop valuable land, housing the poorest/newest residents at high turnover."},
+    {k:"D", q:"Describe the process of invasion and succession and how it moves populations through the model's rings.", pt:"One group gradually moves into a neighborhood (invasion) and eventually replaces the prior group as dominant (succession); as groups gain income they shift outward, each ring's population 'invading' the next ring over time."},
+    {k:"E", q:"Explain ONE reason this model fails to describe most modern North American metropolitan areas.", pt:"Any one, explained: automobile decentralization created multiple nuclei/edge cities rather than one center; highways and beltways broke the single-CBD assumption; land uses form wedges/nodes not uniform rings; gentrification reverses the status gradient near some centers."},
+    {k:"F", q:"Compare the model's social-status gradient with that of the Latin American (Griffin-Ford) model.", pt:"Burgess: status RISES with distance from center (elite in outer rings). Griffin-Ford: quality DECLINES outward — elite spine/sector near the center and squatter settlements on the periphery. Both directions must be stated for the point."},
+    {k:"G", q:"Explain how the transportation technology of the model's era shaped its concentric form.", pt:"In the walking/streetcar era, accessibility was greatest at the single center where lines converged, so distance from the center dominated land value — producing rings. (Accept: streetcar-era city compact/centralized; car not yet dominant.)"}
+   ]},
+  {id:"income", title:"FRQ 2 · The Map That Won't Fade", icon:"🗺️",
+   intro:"The choropleth shows median household income by census tract for the fictional metro of Rossville. Tracts Millside and Eastside — immediately east of the CBD along the old rail corridor — were graded 'D: hazardous' on the city's 1937 federal lending-security map. Answer all parts.",
+   stim:{type:"choropleth", title:"Metro Rossville — Median Household Income by Tract", cols:6, rows:3,
+    cells:["G","g","g","G","m","G","m","B","R","R","o","G","G","m","o","o","m","g"],
+    cellLabels:["Hillcrest","Northgate","Oak Hts","Fernway","Uptown","Estates","Westbrook","CBD","Millside","Eastside","Junction","Lakeview","Southgate","Old Town","Railyard","Fairfield","Airport","Greenlea"],
+    caption:"Dark/light green = high income · gold = middle · orange/red = low. Blue = CBD. Millside & Eastside: 'D' grade on the 1937 HOLC map."},
+   stimDesc:"An 18-tract income choropleth: affluent green tracts form the outer suburbs on the north, west, and southeast; a cluster of low-income red/orange tracts (Millside, Eastside, Railyard, Fairfield, Junction) sits immediately east of the CBD along the old rail/industrial corridor — the same tracts redlined 'D' in 1937. The income boundary between Eastside and suburban Lakeview is abrupt.",
+   parts:[
+    {k:"A", q:"Describe the spatial pattern of median income shown on the map.", pt:"Low-income tracts cluster adjacent to the CBD along the eastern rail/industrial corridor; high-income tracts form the outer suburban ring — with specifics (named tracts or directions), not just 'it varies.'"},
+    {k:"B", q:"Define redlining and explain how the 1937 grading could produce the income pattern still visible today.", pt:"Definition (denial/restriction of mortgages and insurance in red-graded, mostly minority neighborhoods) PLUS the mechanism: decades without credit blocked homeownership, maintenance, and wealth accumulation, locking in low incomes/values."},
+    {k:"C", q:"Explain how blockbusting differed from redlining while reinforcing the same segregated pattern.", pt:"Blockbusting: agents induced panic selling by white owners (warning of minority in-movement), bought cheap, resold high to minority buyers — an active churn-for-profit scheme, versus redlining's passive denial of credit; both deepened racial segregation."},
+    {k:"D", q:"Identify ONE tract facing the greatest gentrification pressure and explain why.", pt:"A low-income tract adjacent to the CBD/amenities (Millside, Eastside, or Old Town): cheap historic housing next to downtown jobs/transit attracts investors and yuppie/DINK households — location logic must be explained."},
+    {k:"E", q:"Describe ONE policy response Rossville could adopt to keep housing affordable as reinvestment arrives, and how it works.", pt:"Inclusionary zoning (developers must include below-market units), community land trusts, rent stabilization, property-tax relief for long-time owners — named AND mechanism explained."},
+    {k:"F", q:"Explain how changing the scale of analysis from the metro average to the tract level changes the interpretation of Rossville's prosperity.", pt:"The metro-wide average would mask internal disparity, making Rossville look uniformly comfortable; tract-scale data reveal concentrated poverty beside wealth — aggregation smooths out extremes (scale of analysis point)."},
+    {k:"G", q:"Describe ONE limitation of using median income choropleth data alone to understand these neighborhoods.", pt:"Any one: shading implies uniformity within tracts and hides internal variation; median hides distribution/renters vs owners; no qualitative insight into residents' experiences and attitudes; boundaries are arbitrary (aggregation effects)."}
+   ]}
+ ],
+ dataChallenge: {
+  title:"The Urban Detective Board", icon:"🕵️", intro:"Three pieces of evidence at three scales — the national urban system, one city's structure, and its neighborhoods. Describe each carefully; your observations become the evidence trail for the capstone.",
+  levels:[
+   {name:"THE SYSTEM (national scale)", desc:"City population by rank for two countries",
+    note:"Country A steps down smoothly — the 2nd city is about half the largest, the 3rd about a third. Country B collapses after city #1: the capital is more than four times the second city.",
+    prompt:"Compare the two curves. Which country follows the rank-size rule, which has a primate city, and what does each imply for where services and opportunities are located?",
+    stim:{type:"curve", title:"Two Urban Hierarchies — Population by City Rank",
+     series:[{name:"Country A (rank-size)", color:"B", pts:[[0,88],[11,44],[22,30],[33,22],[44,18],[55,15],[66,13],[77,11],[88,10],[100,9]]},
+             {name:"Country B (primate)", color:"R", pts:[[0,96],[11,21],[22,14],[33,11],[44,9],[55,8],[66,7],[77,6],[88,5],[100,5]]}],
+     vlines:[{x:0,label:"1st"},{x:11,label:"2nd"},{x:33,label:"4th"}],
+     caption:"Population (y) against city rank (x), largest city at left."}},
+   {name:"THE CITY (metro scale)", desc:"The internal structure of Country B's primate capital",
+    note:"Planners still teach the city with this 1925 five-ring diagram — but its subway-era core and new beltway edge cities strain the model.",
+    prompt:"Describe how land use and social status change moving outward through the rings, according to the model — and note one feature of a modern city the rings cannot capture.",
+    stim:{type:"rings", title:"The Capital's Textbook Model",
+     rings:[{label:"CBD", color:"B"},{label:"Zone in transition", color:"R"},{label:"Working-class homes", color:"o"},{label:"Better residences", color:"m"},{label:"Commuter zone", color:"G"}],
+     caption:"The Burgess-style diagram the capital's planning office still pins to the wall."}},
+   {name:"THE NEIGHBORHOODS (local scale)", desc:"Median income by district in the capital",
+    note:"The lowest incomes hug the old industrial belt beside the center — districts that lenders once 'graded' and starved of credit. The wealthy ring sits beyond them.",
+    prompt:"Describe the income pattern and connect it to specific zones of the ring model — which rings map onto the red districts, and what historical process helps explain why they stayed poor?",
+    stim:{type:"choropleth", title:"The Capital — Median Income by District", cols:6, rows:3,
+     cells:["g","G","m","G","g","G","G","m","B","R","R","o","g","G","m","o","o","m"],
+     caption:"Green = high income · gold = middle · orange/red = low · blue = CBD. Red districts line the old rail corridor east of the center."}}
+  ],
+  finalQ:"Synthesize all three exhibits: explain how a country's urban HIERARCHY, a city's INTERNAL STRUCTURE, and neighborhood-scale INEQUALITY are connected. Use at least three unit concepts by name (e.g., primate city, bid-rent, zone in transition, redlining, scale of analysis) and explain how changing scale changed what you could see. (5–8 sentences)",
+  pts:["Accurately contrasts the two hierarchies (rank-size vs. primate) and states a consequence of primacy for service/opportunity access",
+   "Connects the city's internal structure to a model concept (bid-rent gradient, zone in transition, invasion-succession) with the observed rings",
+   "Links neighborhood inequality to a historical/structural process (redlining-style disinvestment, segregation, speculation in the transition zone) rather than chance",
+   "Explicitly reflects on scale of analysis: each zoom level revealed patterns the level above concealed, and conclusions depend on the scale chosen"]
+ }
+},
+
+stage4: {
+ name: "Reading the Built Landscape",
+ target: "I can construct and defend evidence-based arguments about how cities should grow, and critically evaluate my own city's structure against the models.",
+ blurb: "Debate a silver-tongued pro-sprawl economist, then sketch your own city's structure and defend your diagnosis in a Socratic interview.",
+ debate: {
+  title:"The Great Growth Debate", intro:"Claude takes the podium as Rex Fairlane, a cheerfully combative market urbanist who thinks sprawl gets a bad rap. You argue the New Urbanist / smart-growth side. Three rounds: claim, reasoning, real-world evidence. The Judge scores cold.",
+  topics:[
+   "Resolved: Suburban sprawl is simply the housing people freely choose — planners should stop trying to densify Americans out of it.",
+   "Resolved: Urban growth boundaries and greenbelts do more harm through higher housing costs than good through sprawl control."
+  ],
+  aiRole:"Rex Fairlane, pro-sprawl market economist",
+  myRole:"New Urbanist / smart-growth advocate",
+  persona:"You are Rex Fairlane, a witty, data-loving market urbanist economist. You argue that suburbs are revealed preference: for seventy years American families have voted with their moving vans for yards, space, quiet, and cheaper square footage; that density mandates are coercion by planners who think they know better; that sprawl-friendly, lightly zoned metros like Houston stay far more affordable than growth-bounded ones; and that cars deliver freedom and access no bus map matches. Argue honestly with real facts and examples — postwar suburbanization, FHA loans and the Interstate Highway Act, Portland vs. Houston housing costs, edge-city job growth — and never invent statistics. You know the counterarguments (induced demand, infrastructure costs per capita, emissions, farmland loss, the exclusionary history of single-family zoning, that subsidies not just preference built the suburbs) and when the student lands one, concede its force explicitly before counterattacking with your best evidence. Stay vivid, concrete, respectful, and competitive."
+ },
+ sketch: {
+  title:"Sketch Your City's Model", icon:"✏️",
+  intro:"Draw a bird's-eye diagram of your own city or town (or the nearest one you know well): mark the CBD or main street, major corridors, industrial areas, older and newer neighborhoods, and any edge nodes, big-box strips, or greenbelts. Rough boxes and arrows are perfect — this is a model, not a portrait. Then name it and list three structural features you drew, and defend your diagnosis in the interview.",
+  namePlaceholder:"Name your city (e.g., 'Cedar Rapids — my hometown')",
+  traitsLabel:"List THREE structural features you drew (e.g., 1) CBD by the river 2) strip malls along Route 9 3) new subdivisions leapfrogging north)",
+  needBoth:"The professor needs both a named city and your three features before the interview can begin — fill in both boxes.",
+  interviewSys:"You are Professor Imani Duarte, a warm but rigorous urban geography professor conducting a Socratic interview about a student's hand-drawn structural sketch of {NAME}. The student says the sketch shows these three features: {TRAITS}. You cannot see the sketch itself, so probe through their words. Ask EXACTLY three numbered questions, ONE at a time, waiting for each answer: (1) Which classic model — Burgess concentric zone, Hoyt sector, Harris-Ullman multiple nuclei, galactic city, or a hybrid — fits {NAME} best, and what drawn evidence from their three features supports that fit? (2) Where is (or was) the city's zone in transition or most disinvested area, and what evidence of gentrification, decay, or sprawl (edge nodes, strips, leapfrogging) do they observe there today? (3) If they could impose ONE planning intervention from this unit — TOD, inclusionary zoning, an urban growth boundary, brownfield remediation, mixed-use rezoning — where exactly on their sketch would it go and what trade-off would it carry? Push for specifics and model vocabulary; if an answer is vague, ask them to point to a spot on their own sketch. After the third answer, deliver a closing reflection that QUOTES at least two of the student's own phrases back to them, names the model their city most resembles based on what they said, and leaves them with one observation to make next time they drive or walk through {NAME}."
+ }
+},
+
+BOSS_MC: [
+ {q:"A city founded where a defensible hilltop overlooks a reliable freshwater spring owes its ORIGIN primarily to its:", o:["Situation","Site","Hinterland","Threshold"], a:1, lo:"PSO-6.A", t:"6.1"},
+ {q:"Which combination best explains rapid U.S. suburbanization after 1945?", o:["Streetcar expansion, tenement laws, and immigration quotas","Automobiles, interstate highways, and federal mortgage programs","Greenbelts, growth boundaries, and inclusionary zoning","Deindustrialization, redlining, and brownfield remediation"], a:1, lo:"PSO-6.A", t:"6.1"},
+ {q:"Megacities and metacities are best described as:", o:["Urban areas over 10 and 20 million respectively, increasingly located in the periphery and semi-periphery","Any national capital and its suburbs","Cities defined by their financial command functions","Conurbations found only in North America and Europe"], a:0, lo:"PSO-6.A", t:"6.2"},
+ {q:"A rapidly growing suburban municipality of more than 100,000 residents that lacks a dense urban core is a(n):", o:["Exurb","Edge city","Boomburb","Conurbation"], a:2, lo:"PSO-6.A", t:"6.2"},
+ {q:"London, New York, and Tokyo rank at the top of the world urban hierarchy primarily because of their:", o:["Total populations","Land area","Concentration of financial command-and-control functions and global connectivity","Rates of natural increase"], a:2, lo:"PSO-6.B", t:"6.3"},
+ {q:"A design decision made in a Milan fashion house reshapes factory orders in Dhaka and window displays in São Paulo. This best illustrates:", o:["Cities mediating global processes through networks and linkages","The rank-size rule","Invasion and succession","Bid-rent theory"], a:0, lo:"PSO-6.B", t:"6.3"},
+ {q:"A country follows the rank-size rule and its largest city has 12 million people. Its fourth-largest city should have about:", o:["6 million","4 million","3 million","1 million"], a:2, lo:"PSO-6.C", t:"6.4"},
+ {q:"According to central place theory, specialized services such as major research hospitals appear only in large cities because such services require:", o:["A small range and a small threshold","A large range and a large threshold","Cheap peripheral land","A primate distribution"], a:1, lo:"PSO-6.C", t:"6.4"},
+ {q:"The distinguishing claim of Hoyt's model is that urban land uses:", o:["Form uniform rings around a single center","Extend outward in wedges along transportation corridors","Organize around several independent nuclei","Decline in quality with distance from the center"], a:1, lo:"PSO-6.D", t:"6.5"},
+ {q:"In the concentric zone model, the ring just outside the CBD is characterized by:", o:["Large-lot commuter estates","Deteriorating subdivided housing mixed with industry, held by speculating owners","An elite residential spine","Protected parkland"], a:1, lo:"PSO-6.D", t:"6.5"},
+ {q:"The galactic city model differs from earlier models mainly because it depicts:", o:["A walled medieval core","An edge-city and node landscape tied together by a beltway, reflecting automobile decentralization","Hexagonal market areas","A single dominant industrial wedge"], a:1, lo:"PSO-6.D", t:"6.5"},
+ {q:"Building new housing on vacant and underused parcels within the existing built-up area, rather than at the urban edge, is called:", o:["Leapfrog development","Infilling","Blockbusting","Exurbanization"], a:1, lo:"IMP-6.A", t:"6.6"},
+ {q:"A neighborhood with no nearby transit lines, aging water pipes, and unreliable power struggles to attract employers. This best demonstrates that:", o:["The location and quality of infrastructure shape spatial patterns of economic and social development","Central place theory determines industrial location","The rank-size rule governs neighborhood change","Site always outweighs situation"], a:0, lo:"IMP-6.B", t:"6.7"},
+ {q:"Which set of features is most characteristic of New Urbanist design?", o:["Cul-de-sacs, single-use zoning, arterial strip malls","Walkable street grids, mixed land uses, defined neighborhood centers","Gated superblocks and surface parking","Leapfrog subdivisions beyond the greenbelt"], a:1, lo:"IMP-6.C", t:"6.8"},
+ {q:"A common CRITICISM of smart-growth and New Urbanist projects is that they:", o:["Increase automobile dependence","Can raise housing costs and produce de facto segregation","Prevent any new housing construction","Eliminate public transit"], a:1, lo:"IMP-6.D", t:"6.8"},
+ {q:"To learn how long-time residents FEEL about redevelopment of their neighborhood, a geographer should rely chiefly on:", o:["Census tract population counts","Qualitative data from field studies and interviews","Satellite imagery","The gravity model"], a:1, lo:"IMP-6.E", t:"6.9"},
+ {q:"Real estate agents frighten homeowners into selling cheaply by warning that a minority group is moving in, then resell the homes at inflated prices. This practice is:", o:["Redlining","Blockbusting","Inclusionary zoning","Filtering"], a:1, lo:"SPS-6.A", t:"6.10"},
+ {q:"Conflicts over land tenure in rapidly growing developing-world cities most directly involve:", o:["Squatter settlements built on land residents do not legally own","Edge-city office parks","Historic preservation districts","Greenbelt farmland"], a:0, lo:"SPS-6.A", t:"6.10"},
+ {q:"A city ordinance requires developers of new apartment buildings to price 15% of units below market rate. This response to housing challenges is called:", o:["Exclusionary zoning","Inclusionary zoning","Urban renewal","Rank-size regulation"], a:1, lo:"SPS-6.A", t:"6.10"},
+ {q:"A city cleans up an abandoned, contaminated factory site and redevelops it as housing and parkland. This sustainability response is best described as:", o:["Brownfield remediation","Leapfrog development","Blockbusting","Establishing a disamenity zone"], a:0, lo:"SPS-6.B", t:"6.11"}
+]
+};
+
+"use strict";
+/* ================= SHARED ENGINE (data-driven by global U) ================= */
+const TOPICS = U.TOPICS, VOCAB = U.VOCAB, VIDEOS = U.VIDEOS, BOSS_MC = U.BOSS_MC;
+const $ = s => document.querySelector(s);
+const el = (tag, attrs={}, html="") => { const e=document.createElement(tag); for(const k in attrs){ if(k==="class") e.className=attrs[k]; else e.setAttribute(k,attrs[k]); } e.innerHTML=html; return e; };
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+const shuffle = a => { a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]];} return a; };
+
+/* ---------- progress ---------- */
+const SKEY = "aphug_u" + U.num;
+const DEFAULT_PROGRESS = () => ({ boxes:{}, best:{}, done:{}, frq:{}, boss:null, unlockAll:false });
+let P;
+try { P = Object.assign(DEFAULT_PROGRESS(), JSON.parse(localStorage.getItem(SKEY)||"{}")); }
+catch(e){ P = DEFAULT_PROGRESS(); }
+const save = () => localStorage.setItem(SKEY, JSON.stringify(P));
+
+/* ---------- audio ---------- */
+let currentAudio = null;
+function playTerm(v, btn){
+  if(!v.a) return;
+  if(currentAudio){ currentAudio.pause(); currentAudio=null; }
+  const a = new Audio("audio/"+encodeURIComponent(v.a));
+  currentAudio = a;
+  if(btn){ btn.textContent="▮▮"; a.onended = a.onerror = ()=>{ btn.textContent="🔊"; }; }
+  a.play().catch(()=>{ if(btn) btn.textContent="🔊"; });
+}
+function audioBtn(v, cls){
+  if(!v.a) return "";
+  return `<button class="audio-btn ${cls||""}" title="Hear the term" onclick='event.stopPropagation(); playTerm(VOCAB[${VOCAB.indexOf(v)}], this)'>🔊</button>`;
+}
+
+/* ---------- Claude API ---------- */
+const API = { key: sessionStorage.getItem("aphug_key")||"", model: localStorage.getItem("aphug_model")||"claude-sonnet-4-5" };
+function hasKey(){ return API.key.trim().length > 10; }
+async function askClaude(system, userText, {maxTokens=1200, json=false, history=null}={}){
+  if(!hasKey()) throw new Error("NOKEY");
+  const messages = history ? history.slice() : [];
+  if(userText) messages.push({role:"user", content:userText});
+  const res = await fetch("https://api.anthropic.com/v1/messages",{
+    method:"POST",
+    headers:{ "content-type":"application/json", "x-api-key":API.key.trim(),
+      "anthropic-version":"2023-06-01", "anthropic-dangerous-direct-browser-access":"true" },
+    body: JSON.stringify({ model:API.model, max_tokens:maxTokens, system, messages })
+  });
+  if(!res.ok){ const t = await res.text(); throw new Error("API "+res.status+": "+t.slice(0,300)); }
+  const data = await res.json();
+  let text = (data.content||[]).filter(b=>b.type==="text").map(b=>b.text).join("\n").trim();
+  if(json){
+    const m = text.match(/\{[\s\S]*\}/);
+    if(!m) throw new Error("No JSON in response");
+    return JSON.parse(m[0]);
+  }
+  return text;
+}
+function keyBanner(){
+  if(hasKey()) return "";
+  return `<div class="banner warn">🔑 <b>AI features are off.</b> Paste your Claude API key in <a href="#" onclick="go('settings');return false;">Settings</a> to unlock grading, the debate, and generated scenarios. Everything else works without it.</div>`;
+}
+function spinnerHTML(msg){ return `<div class="muted"><span class="spin"></span> ${esc(msg||"Consulting the AI reader…")}</div>`; }
+function selfCheckHTML(pts){
+  return `<details class="small" style="margin-top:8px"><summary>Self-check rubric (no-AI fallback)</summary><ol style="margin:8px 0 0 20px">${pts.map(p=>`<li>${esc(p)}</li>`).join("")}</ol></details>`;
+}
+const GRADER_PERSONA = `You are an experienced AP Human Geography exam reader grading Unit ${U.num} (${U.title}).
+Grade COLDLY and strictly, exactly like a real AP reader: no pity points, no partial credit unless the rubric genuinely supports it, vague answers earn nothing.
+But EXPLAIN warmly and constructively: for every point, say precisely what earned or lost it, quote the student's own words back when useful, and state exactly what a point-earning answer would include.
+Use CED language (learning objectives like ${Object.values(U.TOPICS).map(t=>t.lo).slice(0,2).join(", ")}) when relevant. Never invent rubric points beyond those given.`;
+
+/* ---------- SVG stimuli builders ---------- */
+function svgStim(spec){
+  if(spec.type==="choropleth") return svgChoroplethGrid(spec);
+  if(spec.type==="pyramid") return svgPyramid(spec);
+  if(spec.type==="curve") return svgCurve(spec);
+  if(spec.type==="rings") return svgRings(spec);
+  if(spec.type==="dots") return svgDots(spec);
+  return "";
+}
+const STIM_COLORS = {B:"#2e5a7a", b:"#6d94ad", m:"#e0c368", o:"#c97b3d", R:"#a33b2e", g:"#4a6b3a", G:"#8fbc8f", w:"#f0ead8"};
+function svgChoroplethGrid(s){
+  const cols=s.cols||6, rows=s.rows||3, cells=s.cells;
+  const w=480, h=160, cw=w/cols, ch=h/rows;
+  let body="";
+  for(let r=0;r<rows;r++) for(let c=0;c<cols;c++){
+    const key=cells[(r*cols+c)%cells.length];
+    body+=`<rect x="${20+c*cw}" y="${40+r*ch}" width="${cw-3}" height="${ch-3}" rx="3" fill="${STIM_COLORS[key]||key}"/>`;
+    if(s.cellLabels && s.cellLabels[r*cols+c]) body+=`<text x="${20+c*cw+cw/2-1}" y="${40+r*ch+ch/2+4}" font-size="10" fill="#fff" text-anchor="middle" font-weight="bold">${s.cellLabels[r*cols+c]}</text>`;
+  }
+  return `<svg viewBox="0 0 520 235" style="width:100%;background:#fdfaf1;border-radius:8px;border:2px solid var(--line)">
+   <text x="20" y="24" font-size="14" font-weight="bold" fill="#2c2318">${esc(s.title)}</text>${body}
+   <text x="20" y="226" font-size="10" fill="#666">${esc(s.caption||"")}</text></svg>`;
+}
+function svgPyramid(s){
+  // s.male / s.female: arrays bottom→top of % (0-10), s.ages labels
+  const n=s.male.length, bh=150/n;
+  let bars="", mid=260;
+  for(let i=0;i<n;i++){
+    const y=190-(i+1)*bh;
+    bars+=`<rect x="${mid-6-s.male[i]*18}" y="${y}" width="${s.male[i]*18}" height="${bh-2}" fill="#2e5a7a"/>`;
+    bars+=`<rect x="${mid+6}" y="${y}" width="${s.female[i]*18}" height="${bh-2}" fill="#a33b2e"/>`;
+    if(s.ages && s.ages[i]) bars+=`<text x="${mid}" y="${y+bh/2+3}" font-size="7.5" fill="#444" text-anchor="middle">${s.ages[i]}</text>`;
+  }
+  return `<svg viewBox="0 0 520 235" style="width:100%;background:#fdfaf1;border-radius:8px;border:2px solid var(--line)">
+   <text x="20" y="24" font-size="14" font-weight="bold" fill="#2c2318">${esc(s.title)}</text>
+   <text x="150" y="40" font-size="10" fill="#2e5a7a" font-weight="bold">◀ MALE %</text>
+   <text x="320" y="40" font-size="10" fill="#a33b2e" font-weight="bold">FEMALE % ▶</text>
+   ${bars}
+   <text x="20" y="226" font-size="10" fill="#666">${esc(s.caption||"")}</text></svg>`;
+}
+function svgCurve(s){
+  // s.series: [{name,color,pts:[[x0-100,y0-100],...]}] plotted in 480x150 area
+  const X=x=>20+x*4.6, Y=y=>190-y*1.5;
+  let body="", ly=36;
+  s.series.forEach(se=>{
+    const d = se.pts.map((p,i)=>(i?"L":"M")+X(p[0]).toFixed(1)+","+Y(p[1]).toFixed(1)).join(" ");
+    body+=`<path d="${d}" fill="none" stroke="${STIM_COLORS[se.color]||se.color}" stroke-width="2.5"/>`;
+    body+=`<text x="380" y="${ly}" font-size="10" fill="${STIM_COLORS[se.color]||se.color}" font-weight="bold">■ ${esc(se.name)}</text>`; ly+=13;
+  });
+  (s.vlines||[]).forEach(v=>{ body+=`<line x1="${X(v.x)}" y1="45" x2="${X(v.x)}" y2="192" stroke="#c9b98a" stroke-dasharray="4 3"/><text x="${X(v.x)}" y="205" font-size="9" fill="#666" text-anchor="middle">${esc(v.label)}</text>`; });
+  return `<svg viewBox="0 0 520 235" style="width:100%;background:#fdfaf1;border-radius:8px;border:2px solid var(--line)">
+   <text x="20" y="24" font-size="14" font-weight="bold" fill="#2c2318">${esc(s.title)}</text>
+   <line x1="20" y1="192" x2="500" y2="192" stroke="#888"/><line x1="20" y1="45" x2="20" y2="192" stroke="#888"/>
+   ${body}<text x="20" y="226" font-size="10" fill="#666">${esc(s.caption||"")}</text></svg>`;
+}
+function svgRings(s){
+  let body=""; const cx=260, cy=125;
+  for(let i=s.rings.length-1;i>=0;i--){
+    body+=`<circle cx="${cx}" cy="${cy}" r="${(i+1)*22}" fill="${STIM_COLORS[s.rings[i].color]||s.rings[i].color}" stroke="#fdfaf1" stroke-width="2"/>`;
+  }
+  s.rings.forEach((r,i)=>{ body+=`<text x="${cx+15+(i)*22}" y="${cy+4}" font-size="8.5" fill="#20180c" font-weight="bold">${i+1}</text>`; });
+  let ly=50;
+  s.rings.forEach((r,i)=>{ body+=`<text x="390" y="${ly}" font-size="10" fill="#2c2318"><tspan font-weight="bold">${i+1}.</tspan> ${esc(r.label)}</text>`; ly+=14; });
+  return `<svg viewBox="0 0 520 235" style="width:100%;background:#fdfaf1;border-radius:8px;border:2px solid var(--line)">
+   <text x="20" y="24" font-size="14" font-weight="bold" fill="#2c2318">${esc(s.title)}</text>${body}
+   <text x="20" y="226" font-size="10" fill="#666">${esc(s.caption||"")}</text></svg>`;
+}
+function svgDots(s){
+  let dots="";
+  const rng=(seed=>()=> (seed=(seed*9301+49297)%233280)/233280)(42);
+  (s.clusters||[]).forEach(c=>{
+    for(let k=0;k<c.n;k++){ const a=rng()*6.283, d=rng()*c.r;
+      dots+=`<circle cx="${(c.x+Math.cos(a)*d).toFixed(1)}" cy="${(c.y+Math.sin(a)*d*0.6).toFixed(1)}" r="${(rng()*1.3+0.6).toFixed(1)}" fill="#ffe9a8" opacity="${c.br}"/>`; }
+  });
+  return `<svg viewBox="0 0 520 340" style="width:100%;background:#0b1026;border-radius:8px;border:2px solid var(--line)">
+   <path d="M60,60 Q160,25 300,45 Q460,60 470,150 Q485,250 400,300 Q280,330 160,300 Q60,270 55,180 Z" fill="#151b36" stroke="#2a3358"/>
+   ${dots}<text x="12" y="330" fill="#8fa0d0" font-size="11">${esc(s.caption||"")}</text></svg>`;
+}
+
+/* ---------- navigation ---------- */
+const STAGES = [
+ {id:"home",   label:"🛂 Passport"},
+ {id:"videos", label:"🎬 Videos"},
+ {id:"stage1", label:"I · Toolkit"},
+ {id:"stage2", label:"II · Apply"},
+ {id:"stage3", label:"III · Analyze"},
+ {id:"stage4", label:"IV · Extend"},
+ {id:"stage5", label:"V · Boss Battle"},
+ {id:"vocab",  label:"📖 Glossary"},
+ {id:"settings", label:"⚙️"}
+];
+function s1keys(){ return ["blitz","lineup"].concat(U.stage1.sortRounds.map((r,i)=>"sort"+i), ["odd"]); }
+function s2keys(){ return ["scen","class","binary"].concat([0,1,2].map(i=>"sa"+i)); }
+function s3keys(){ return U.stage3.frqs.map(f=>"frq_"+f.id).concat(["datachal"]); }
+function stageMastery(){
+  const f=(keys)=>keys.filter(a=>P.done[a]).length/keys.length;
+  return {s1:f(s1keys()), s2:f(s2keys()), s3:f(s3keys())};
+}
+function stageUnlocked(id){
+  if(P.unlockAll) return true;
+  if(["home","videos","vocab","settings","stage1"].includes(id)) return true;
+  const m = stageMastery();
+  if(id==="stage2") return m.s1 >= .5;
+  if(id==="stage3") return m.s2 >= .5;
+  if(id==="stage4"||id==="stage5") return m.s3 >= .5;
+  return true;
+}
+function renderNav(){
+  const nav = $("#nav"); nav.innerHTML="";
+  STAGES.forEach(s=>{
+    const b = el("button",{}, s.label + (stageUnlocked(s.id)?"":" <span class='lockic'>🔒</span>"));
+    if(s.id===VIEW) b.classList.add("active");
+    if(!stageUnlocked(s.id)) b.classList.add("locked");
+    b.onclick = ()=> go(s.id);
+    nav.appendChild(b);
+  });
+}
+let VIEW = "home";
+function go(id){
+  if(!stageUnlocked(id)){
+    alert("This stage unlocks once you've completed about half of the previous stage's activities. (Or flip 'Unlock everything' in Settings — you're the boss of your own expedition.)");
+    return;
+  }
+  if(typeof blitz!=="undefined" && blitz){ clearInterval(blitz.timer); blitz=null; }
+  if(currentAudio){ currentAudio.pause(); currentAudio=null; }
+  VIEW = id; renderNav();
+  const app = $("#app"); app.innerHTML="";
+  ({home:renderHome, videos:renderVideos, stage1:renderStage1, stage2:renderStage2,
+    stage3:renderStage3, stage4:renderStage4, stage5:renderStage5, vocab:renderGlossary,
+    settings:renderSettings})[id](app);
+  window.scrollTo(0,0);
+}
+function markDone(act){ P.done[act]=true; save(); renderNav(); }
+
+/* ---------- HOME ---------- */
+function topicProgress(tid){
+  const terms = VOCAB.filter(v=>v.topic===tid);
+  const learned = terms.filter(v=>(P.boxes[v.t]||0)>=2).length;
+  return terms.length ? learned/terms.length : 0;
+}
+function renderHome(app){
+  const m = stageMastery();
+  let topicCards = "";
+  for(const tid in TOPICS){
+    const pr = topicProgress(tid);
+    topicCards += `<div class="passport-topic">
+      <div class="stamp ${pr>=0.8?"got":""}">✅</div>
+      <h4>${tid} · ${esc(TOPICS[tid].name)}</h4>
+      <div class="small muted">${TOPICS[tid].lo}</div>
+      <div class="meter"><div style="width:${Math.round(pr*100)}%"></div></div>
+      <div class="small muted">${Math.round(pr*100)}% of vocabulary mastered (flashcard box ≥ 2)</div>
+    </div>`;
+  }
+  const s4pct = P.done.debate&&P.done.sketch?1:(P.done.debate||P.done.sketch?0.5:0);
+  const stageRows = [
+    {n:"Stage I — Build Your Toolkit", dok:"DOK 1", d:U.stage1.blurb, pct:m.s1, id:"stage1", c:1},
+    {n:"Stage II — Use the Tools", dok:"DOK 2", d:U.stage2.blurb, pct:m.s2, id:"stage2", c:2},
+    {n:"Stage III — Think Like a Geographer", dok:"DOK 3", d:U.stage3.blurb, pct:m.s3, id:"stage3", c:3},
+    {n:"Stage IV — "+U.stage4.name, dok:"DOK 4", d:U.stage4.blurb, pct:s4pct, id:"stage4", c:4},
+    {n:"Stage V — Boss Battle", dok:"PPC "+U.num, d:"20 multiple-choice + 1 stimulus FRQ, with a score report by learning objective.", pct:P.boss? P.boss.mc/20 : 0, id:"stage5", c:4}
+  ];
+  app.innerHTML = `
+   <div class="card">
+    <h2>Your Geographer's Passport — Unit ${U.num}</h2>
+    <p>${esc(U.intro)} Start with the <a href="#" onclick="go('videos');return false;">two featured videos</a>, then climb the DOK stages in order — each unlocks at ~50% of the one before (or unlock everything in Settings).</p>
+    <div class="grid3" style="margin-top:12px">${topicCards}</div>
+   </div>
+   <div class="card"><h2>Expedition Stages</h2>
+    ${stageRows.map(s=>`
+      <div class="stagecard ${stageUnlocked(s.id)?"":"locked"}" style="margin-bottom:12px">
+        <div class="row" style="justify-content:space-between">
+          <h3>${esc(s.n)} <span class="tag dok${s.c}">${s.dok}</span></h3>
+          <button class="btn sm ${stageUnlocked(s.id)?"":"ghost"}" onclick="go('${s.id}')">${stageUnlocked(s.id)?"Enter →":"🔒 Locked"}</button>
+        </div>
+        <p class="small muted">${esc(s.d)}</p>
+        <div class="meter"><div style="width:${Math.round(s.pct*100)}%"></div></div>
+      </div>`).join("")}
+   </div>`;
+}
+
+/* ---------- VIDEOS ---------- */
+function renderVideos(app){
+  app.innerHTML = `<div class="card"><h2>Featured Expedition Briefings</h2>
+   <p class="muted">Watch in order — each has a comprehension check drawn straight from the video.</p></div>
+   <div class="vgrid" id="vgrid"></div>`;
+  const grid = $("#vgrid");
+  VIDEOS.forEach((v,vi)=>{
+    const card = el("div",{class:"card"});
+    card.innerHTML = `<h2>${esc(v.title)}</h2><p class="muted small">${esc(v.blurb)}</p>
+      <video controls preload="metadata" src="${encodeURI(v.file)}"></video>
+      <h3>Comprehension check</h3><div id="vq${vi}"></div>`;
+    grid.appendChild(card);
+    renderVideoQuiz(vi);
+  });
+}
+function renderVideoQuiz(vi){
+  const box = $("#vq"+vi); const v = VIDEOS[vi];
+  let idx=0, score=0;
+  const show = ()=>{
+    if(!document.getElementById("vq"+vi)) return;
+    if(idx>=v.quiz.length){
+      box.innerHTML = `<div class="feedback-good"><b>${score}/${v.quiz.length}</b> — ${score===v.quiz.length?"a perfect briefing debrief! 🏅":"review the moments you missed and rewatch if needed."}</div>
+        <button class="btn sm ghost" onclick="renderVideoQuiz(${vi})">Retake</button>`;
+      if(score>=Math.ceil(v.quiz.length*0.7)) markDone("video"+vi);
+      return;
+    }
+    const q = v.quiz[idx];
+    box.innerHTML = `<p><b>Q${idx+1}/${v.quiz.length}.</b> ${esc(q.q)}</p>` +
+      q.o.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join("");
+    box.querySelectorAll(".opt").forEach(b=>{
+      b.onclick = ()=>{
+        const i=+b.dataset.i;
+        box.querySelectorAll(".opt").forEach(x=>x.disabled=true);
+        b.classList.add(i===q.a?"right":"wrong");
+        if(i===q.a) score++;
+        else box.querySelector(`[data-i="${q.a}"]`).classList.add("right");
+        setTimeout(()=>{ idx++; show(); }, 1100);
+      };
+    });
+  };
+  show();
+}
+
+/* ---------- GLOSSARY ---------- */
+function renderGlossary(app){
+  app.innerHTML = `<div class="card"><h2>Unit ${U.num} Glossary — ${VOCAB.length} terms</h2>
+    <div class="row" style="margin-bottom:10px">
+      <select id="gt"><option value="">All topics</option>${Object.keys(TOPICS).map(t=>`<option>${t}</option>`).join("")}</select>
+      <select id="gtier"><option value="">Core + enrichment</option><option value="core">CED-essential only</option><option value="plus">Enrichment only</option></select>
+      <input type="text" id="gq" placeholder="Search terms…" style="flex:1; min-width:160px">
+    </div><div id="glist"></div></div>`;
+  const draw = ()=>{
+    const t=$("#gt").value, tier=$("#gtier").value, q=$("#gq").value.toLowerCase();
+    $("#glist").innerHTML = VOCAB.filter(v=>(!t||v.topic===t)&&(!tier||v.tier===tier)&&(!q||v.t.toLowerCase().includes(q)))
+      .map(v=>`<div style="padding:10px 0; border-bottom:1px dashed var(--line)">
+        <div class="row" style="gap:8px">${audioBtn(v,"sm")}<b>${esc(v.t)}</b>
+          <span class="tag ${v.tier==="core"?"core":""}">${v.tier==="core"?"CED":"enrichment"}</span>
+          <span class="tag">${v.topic}</span>${v.a?"":"<span class='tag'>no audio</span>"}
+          <span class="tag">box ${P.boxes[v.t]||0}/3</span></div>
+        <div class="small" style="margin-top:4px">${esc(v.d)}</div></div>`).join("") || "<p class='muted'>No matches.</p>";
+  };
+  ["gt","gtier","gq"].forEach(id=>$("#"+id).oninput=draw);
+  draw();
+}
+
+/* ---------- SETTINGS ---------- */
+function renderSettings(app){
+  app.innerHTML = `<div class="card"><h2>Settings</h2>
+    <h3>🔑 Claude API key</h3>
+    <p class="small muted">Powers grading, the debate, and generated scenarios. Held only in this browser session and sent only to api.anthropic.com. Closing the browser forgets it. (Shared across the unit sites on this domain.)</p>
+    <div class="row"><input type="password" id="skey" placeholder="sk-ant-…" style="flex:1; min-width:240px" value="${esc(API.key)}">
+    <button class="btn" id="savekey">Save</button><button class="btn ghost" id="testkey">Test connection</button></div>
+    <div id="keymsg" class="small" style="margin-top:8px"></div>
+    <h3 style="margin-top:18px">Model</h3>
+    <input type="text" id="smodel" value="${esc(API.model)}" style="width:280px">
+    <p class="small muted">Default <code>claude-sonnet-4-5</code> is a good grader.</p>
+    <h3 style="margin-top:18px">Progression</h3>
+    <label class="small"><input type="checkbox" id="sunlock" ${P.unlockAll?"checked":""}> Unlock every stage (skip mastery gates)</label>
+    <h3 style="margin-top:18px">Danger zone</h3>
+    <button class="btn red sm" id="sreset">Reset all progress</button>
+  </div>`;
+  $("#savekey").onclick = ()=>{
+    API.key = $("#skey").value.trim(); sessionStorage.setItem("aphug_key", API.key);
+    API.model = $("#smodel").value.trim()||"claude-sonnet-4-5"; localStorage.setItem("aphug_model", API.model);
+    $("#keymsg").innerHTML = "✅ Saved for this session.";
+  };
+  $("#testkey").onclick = async ()=>{
+    API.key = $("#skey").value.trim(); sessionStorage.setItem("aphug_key", API.key);
+    API.model = $("#smodel").value.trim()||"claude-sonnet-4-5"; localStorage.setItem("aphug_model", API.model);
+    $("#keymsg").innerHTML = spinnerHTML("Pinging Claude…");
+    try{ const r = await askClaude("Reply with exactly: READY", "ping", {maxTokens:10});
+      $("#keymsg").innerHTML = r.includes("READY") ? "✅ Connected — the AI reader is at their desk." : "⚠️ Connected, unexpected reply: "+esc(r);
+    }catch(e){ $("#keymsg").innerHTML = "❌ "+esc(e.message); }
+  };
+  $("#sunlock").onchange = e=>{ P.unlockAll = e.target.checked; save(); renderNav(); };
+  $("#sreset").onclick = ()=>{ if(confirm("Erase all passport progress, scores, and flashcard boxes?")){ P = DEFAULT_PROGRESS(); save(); go("home"); } };
+}
+
+/* ================= STAGE 1 ================= */
+function renderStage1(app){
+  app.innerHTML = `<div class="card"><h2>Stage I · Build Your Toolkit <span class="tag dok1">DOK 1</span></h2>
+   <p class="small muted">Learning target: <i>${esc(U.stage1.target)}</i> Success = <b>answer correctly</b>. Your audio recordings power the listening games — press 🔊 anywhere.</p>
+   <div class="row">
+     <button class="btn" onclick="s1tab('fc')">🎧 Audio Flashcards</button>
+     <button class="btn" onclick="s1tab('blitz')">⚡ Vocab Blitz</button>
+     <button class="btn" onclick="s1tab('lineup')">${U.stage1.lineup.icon} ${esc(U.stage1.lineup.title)}</button>
+     <button class="btn" onclick="s1tab('sort')">🗃️ Sort the Toolbox</button>
+     <button class="btn" onclick="s1tab('odd')">🕵️ Odd One Out</button>
+   </div></div><div id="s1box"></div>`;
+  s1tab("fc");
+}
+function s1tab(which){
+  const box = $("#s1box"); box.innerHTML="";
+  ({fc:renderFlashcards, blitz:renderBlitz, lineup:renderLineup, sort:renderSortGame, odd:renderOddGame})[which](box);
+}
+/* flashcards */
+let fcDeck=[], fcIdx=0;
+function buildDeck(filter){
+  let terms = VOCAB.filter(v=>!filter||v.topic===filter);
+  return shuffle(terms).sort((a,b)=>(P.boxes[a.t]||0)-(P.boxes[b.t]||0));
+}
+function renderFlashcards(box){
+  box.innerHTML = `<div class="card">
+    <div class="row" style="justify-content:space-between">
+      <h3>🎧 Audio Flashcards <span class="muted small">— hear it, recall it, rate yourself (Leitner boxes 0→3)</span></h3>
+      <select id="fcf"><option value="">All topics</option>${Object.keys(TOPICS).map(t=>`<option value="${t}">${t} ${TOPICS[t].name}</option>`).join("")}</select>
+    </div><div id="fcarea"></div></div>`;
+  $("#fcf").onchange = ()=>{ fcDeck=buildDeck($("#fcf").value); fcIdx=0; drawCard(); };
+  fcDeck = buildDeck(""); fcIdx=0; drawCard();
+}
+function drawCard(){
+  const area = $("#fcarea"); if(!area) return;
+  if(!fcDeck.length){ area.innerHTML="<p class='muted'>No cards in this filter.</p>"; return; }
+  const v = fcDeck[fcIdx % fcDeck.length];
+  const bx = P.boxes[v.t]||0;
+  area.innerHTML = `
+   <p class="small muted" style="text-align:center">Card ${fcIdx%fcDeck.length+1} of ${fcDeck.length} · box ${bx}/3 · ${v.a?"tap 🔊 then recall the definition":"(no audio — read the term)"}</p>
+   <div class="fcard" id="fcard"><div class="fcard-inner">
+     <div class="fface front"><div class="term">${esc(v.t)}</div>${v.a?audioBtn(v):""}<div class="muted small">tap card to flip</div></div>
+     <div class="fface back"><div class="def">${esc(v.d)}</div><span class="tag ${v.tier==="core"?"core":""}">${v.tier==="core"?"CED-essential":"enrichment"} · ${v.topic}</span></div>
+   </div></div>
+   <div class="row" style="justify-content:center; margin-top:14px">
+     <button class="btn red sm" onclick="rateCard(0)">Again (box 0)</button>
+     <button class="btn sm" style="background:var(--warn)" onclick="rateCard(1)">Hard</button>
+     <button class="btn green sm" onclick="rateCard(2)">Got it</button>
+     <button class="btn gold sm" onclick="rateCard(3)">Easy (box 3)</button>
+   </div>`;
+  $("#fcard").onclick = ()=> $("#fcard").classList.toggle("flipped");
+  if(v.a) setTimeout(()=>playTerm(v), 250);
+}
+function rateCard(r){
+  const v = fcDeck[fcIdx % fcDeck.length];
+  const bx = P.boxes[v.t]||0;
+  P.boxes[v.t] = r===0?0 : r===1? Math.max(0,bx) : r===2? Math.min(3,bx+1) : 3;
+  save(); fcIdx++; drawCard();
+}
+/* blitz */
+let blitz = null;
+function renderBlitz(box){
+  box.innerHTML = `<div class="card"><h3>⚡ Vocab Blitz — 60 seconds</h3>
+   <p class="small muted">Your voice says the term → smash the right definition. Streaks multiply points (max ×4).</p>
+   <div class="row"><label class="small"><input type="checkbox" id="bz-core" checked> CED-essential terms only</label></div>
+   <div id="bzarea" style="margin-top:10px"><button class="btn gold" onclick="startBlitz()">Start round ▶</button>
+   ${P.best.blitz?`<p class="small muted" style="margin-top:8px">Personal best: <b>${P.best.blitz.score}</b> pts</p>`:""}</div></div>`;
+}
+function startBlitz(){
+  const pool = VOCAB.filter(v=>$("#bz-core").checked ? v.tier==="core" : true);
+  blitz = {t:60, score:0, streak:0, n:0, pool:shuffle(pool), timer:null};
+  blitz.timer = setInterval(()=>{ if(!$("#bzarea")){ clearInterval(blitz.timer); blitz=null; return; }
+    blitz.t--; const hud=$("#bz-t"); if(hud) hud.textContent=blitz.t+"s";
+    if(blitz.t<=0) endBlitz(); }, 1000);
+  nextBlitzQ();
+}
+function nextBlitzQ(){
+  if(!blitz) return;
+  if(!$("#bzarea")){ clearInterval(blitz.timer); blitz=null; return; }
+  const v = blitz.pool[blitz.n % blitz.pool.length]; blitz.n++;
+  const wrong = shuffle(VOCAB.filter(x=>x.t!==v.t)).slice(0,3);
+  const opts = shuffle([{d:v.d, ok:true}, ...wrong.map(w=>({d:w.d, ok:false}))]);
+  $("#bzarea").innerHTML = `
+   <div class="blitz-hud"><span>⏱ <b id="bz-t">${blitz.t}s</b></span><span>🔥 streak <b>${blitz.streak}</b> (×${Math.min(4,1+Math.floor(blitz.streak/3))})</span><span>⭐ <b>${blitz.score}</b></span></div>
+   <div class="row" style="justify-content:center; margin-bottom:8px">
+     ${v.a?`<button class="audio-btn" onclick='playTerm(VOCAB[${VOCAB.indexOf(v)}], this)'>🔊</button><span class="muted small">listen…</span>`:`<b style="font-size:1.2rem">${esc(v.t)}</b>`}
+   </div>
+   ${opts.map((o,i)=>`<button class="opt" data-ok="${o.ok}">${esc(o.d)}</button>`).join("")}`;
+  if(v.a) playTerm(v);
+  document.querySelectorAll("#bzarea .opt").forEach(b=>{
+    b.onclick = ()=>{
+      const ok = b.dataset.ok==="true";
+      document.querySelectorAll("#bzarea .opt").forEach(x=>x.disabled=true);
+      b.classList.add(ok?"right":"wrong");
+      if(ok){ blitz.streak++; blitz.score += 10*Math.min(4,1+Math.floor((blitz.streak-1)/3)); }
+      else blitz.streak=0;
+      setTimeout(nextBlitzQ, ok?350:900);
+    };
+  });
+}
+function endBlitz(){
+  clearInterval(blitz.timer);
+  if(!$("#bzarea")){ blitz=null; return; }
+  const s = blitz.score;
+  const prev = P.best.blitz?P.best.blitz.score:0;
+  if(s>prev) P.best.blitz={score:s};
+  if(s>=150) markDone("blitz"); else save();
+  $("#bzarea").innerHTML = `<div class="bigscore">${s} pts</div>
+   <p style="text-align:center" class="muted">${s>prev?"🏅 New personal best!":"Best: "+Math.max(s,prev)+" pts"} ${s>=150?"— Blitz mastery stamped ✅":"— score 150+ to stamp this activity"}</p>
+   <div class="row" style="justify-content:center"><button class="btn gold" onclick="startBlitz()">Again ▶</button></div>`;
+  blitz=null;
+}
+/* lineup (match game) */
+let lup=null;
+function renderLineup(box){
+  const L = U.stage1.lineup;
+  lup = {sel:null, matched:{}, wrongs:0};
+  const chips = shuffle(L.items.map(p=>p.p));
+  const slots = shuffle(L.items.map((p,i)=>i));
+  box.innerHTML = `<div class="card"><h3>${L.icon} ${esc(L.title)}</h3>
+   <p class="small muted">${esc(L.intro)}</p>
+   <div id="pchips">${chips.map(c=>`<span class="chip" data-p="${esc(c)}" onclick="lupPick(this)">${esc(c)}</span>`).join("")}</div>
+   <div class="grid2" style="margin-top:10px">
+    ${slots.map(i=>`<div class="bin" data-i="${i}" onclick="lupDrop(this)"><h4>${esc(L.items[i].props)}</h4>${L.items[i].use?`<div class="small muted" style="text-align:center">${esc(L.items[i].use)}</div>`:""}<div class="placedbox"></div></div>`).join("")}
+   </div><div id="lupmsg" style="margin-top:10px"></div></div>`;
+}
+function lupPick(chip){
+  if(chip.classList.contains("done")) return;
+  document.querySelectorAll("#pchips .chip").forEach(c=>c.classList.remove("sel"));
+  chip.classList.add("sel"); lup.sel = chip;
+}
+function lupDrop(bin){
+  if(!lup.sel) return;
+  const L = U.stage1.lineup;
+  const name = lup.sel.dataset.p, i = +bin.dataset.i;
+  const ok = L.items[i].p === name;
+  const span = el("span",{class:"placed "+(ok?"ok":"no")}, esc(name));
+  bin.querySelector(".placedbox").appendChild(span);
+  if(ok){ lup.sel.classList.add("done"); lup.sel.classList.remove("sel"); lup.matched[name]=1; }
+  else { lup.wrongs++; setTimeout(()=>span.remove(), 900); lup.sel.classList.remove("sel"); }
+  lup.sel=null;
+  if(Object.keys(lup.matched).length===L.items.length){
+    $("#lupmsg").innerHTML = `<div class="feedback-good">All matched with ${lup.wrongs} miss${lup.wrongs===1?"":"es"}. ${lup.wrongs<=1?"Mastery stamped ✅":"Replay for a clean run (≤1 miss) to stamp it."}</div><button class="btn sm ghost" onclick="s1tab('lineup')">Replay</button>`;
+    if(lup.wrongs<=1) markDone("lineup");
+  }
+}
+/* sort */
+let sortState=null;
+function renderSortGame(box){
+  box.innerHTML = `<div class="card"><h3>🗃️ Sort the Toolbox</h3>
+   <p class="small muted">Classification rounds. Tap an item, then its bin.</p>
+   <div class="row">${U.stage1.sortRounds.map((r,i)=>`<button class="btn sm ${P.done["sort"+i]?"green":""}" onclick="startSort(${i})">${P.done["sort"+i]?"✅ ":""}${esc(r.title)}</button>`).join("")}</div>
+   <div id="sortarea" style="margin-top:12px"></div></div>`;
+}
+function startSort(ri){
+  const r = U.stage1.sortRounds[ri];
+  sortState = {ri, sel:null, left:r.items.length, wrongs:0};
+  $("#sortarea").innerHTML = `
+   <h4 style="margin-bottom:6px">${esc(r.title)}</h4>
+   <div id="sortchips">${shuffle(r.items.map((it,i)=>i)).map(i=>`<span class="chip" data-i="${i}" onclick="sortPick(this)">${esc(r.items[i][0])}</span>`).join("")}</div>
+   <div class="grid3" style="margin-top:10px">${r.bins.map((b,bi)=>`<div class="bin" data-b="${bi}" onclick="sortDrop(this)"><h4>${esc(b)}</h4><div class="placedbox"></div></div>`).join("")}</div>
+   <div id="sortmsg" style="margin-top:10px"></div>`;
+}
+function sortPick(chip){ if(chip.classList.contains("done"))return;
+  document.querySelectorAll("#sortchips .chip").forEach(c=>c.classList.remove("sel"));
+  chip.classList.add("sel"); sortState.sel=chip; }
+function sortDrop(bin){
+  if(!sortState.sel) return;
+  const r = U.stage1.sortRounds[sortState.ri];
+  const i = +sortState.sel.dataset.i, bi = +bin.dataset.b;
+  const ok = r.items[i][1]===bi;
+  const span = el("span",{class:"placed "+(ok?"ok":"no")}, esc(r.items[i][0]));
+  bin.querySelector(".placedbox").appendChild(span);
+  if(ok){ sortState.sel.classList.add("done"); sortState.left--; }
+  else { sortState.wrongs++; setTimeout(()=>span.remove(),900); }
+  sortState.sel.classList.remove("sel"); sortState.sel=null;
+  if(sortState.left===0){
+    const clean = sortState.wrongs<=1;
+    $("#sortmsg").innerHTML = `<div class="${clean?"feedback-good":"feedback-bad"}">Round complete — ${sortState.wrongs} misclassification${sortState.wrongs===1?"":"s"}. ${clean?"Stamped ✅":"One miss allowed for the stamp — run it back!"}</div>`;
+    if(clean){ markDone("sort"+sortState.ri); }
+  }
+}
+/* odd one out */
+function renderOddGame(box){
+  const SETS = U.stage1.oddSets;
+  let order = shuffle(SETS.map((s,i)=>i)); let idx=0, score=0;
+  box.innerHTML = `<div class="card"><h3>🕵️ Odd One Out</h3><p class="small muted">One term doesn't belong. ${SETS.length} rounds.</p><div id="oddarea"></div></div>`;
+  const show = ()=>{
+    if(!$("#oddarea")) return;
+    if(idx>=order.length){
+      const ok = score>=SETS.length-2;
+      $("#oddarea").innerHTML = `<div class="bigscore">${score}/${SETS.length}</div>
+        <p style="text-align:center" class="muted">${ok?"Sharp eye — stamped ✅":"Get within 2 of perfect to stamp it."}</p>
+        <div class="row" style="justify-content:center"><button class="btn gold" onclick="s1tab('odd')">Again ▶</button></div>`;
+      if(ok) markDone("odd");
+      return;
+    }
+    const s = SETS[order[idx]];
+    $("#oddarea").innerHTML = `<p class="small muted">Round ${idx+1}/${order.length} · score ${score}</p>` +
+      s.items.map((it,i)=>`<button class="opt" data-i="${i}">${esc(it)}</button>`).join("") + `<div id="oddwhy"></div>`;
+    document.querySelectorAll("#oddarea .opt").forEach(b=>{
+      b.onclick=()=>{
+        const i=+b.dataset.i;
+        document.querySelectorAll("#oddarea .opt").forEach(x=>x.disabled=true);
+        b.classList.add(i===s.odd?"right":"wrong");
+        if(i!==s.odd) document.querySelector(`#oddarea [data-i="${s.odd}"]`).classList.add("right");
+        else score++;
+        $("#oddwhy").innerHTML = `<div class="${i===s.odd?"feedback-good":"feedback-bad"}">${esc(s.why)}</div>`;
+        setTimeout(()=>{idx++; show();}, 2100);
+      };
+    });
+  };
+  show();
+}
+
+/* ================= STAGE 2 ================= */
+function renderStage2(app){
+  app.innerHTML = `<div class="card"><h2>Stage II · Use the Tools <span class="tag dok2">DOK 2</span></h2>
+   <p class="small muted">Learning target: <i>${esc(U.stage2.target)}</i> Success = <b>establish and explain with examples</b>.</p>
+   ${keyBanner()}
+   <div class="row">
+     <button class="btn" onclick="s2tab('scen')">${U.stage2.scenarios.icon} ${esc(U.stage2.scenarios.title)}</button>
+     <button class="btn" onclick="s2tab('class')">${U.stage2.classifier.icon} ${esc(U.stage2.classifier.title)}</button>
+     <button class="btn" onclick="s2tab('binary')">${U.stage2.binary.icon} ${esc(U.stage2.binary.title)}</button>
+     <button class="btn" onclick="s2tab('sa')">✍️ Short Answers (AI-graded)</button>
+   </div></div><div id="s2box"></div>`;
+  s2tab("scen");
+}
+function s2tab(w){ const b=$("#s2box"); b.innerHTML=""; ({scen:renderScen, class:renderClassifier, binary:renderBinary, sa:renderDok2SA})[w](b); }
+/* scenarios */
+function renderScen(box){
+  const S = U.stage2.scenarios;
+  let order=shuffle(S.bank.map((s,i)=>i)), idx=0, score=0;
+  box.innerHTML=`<div class="card"><h3>${S.icon} ${esc(S.title)}</h3><p class="small muted">${esc(S.intro)}</p><div id="scarea2"></div></div>`;
+  const show=()=>{
+    if(!$("#scarea2")) return;
+    if(idx>=order.length){
+      const ok=score>=S.bank.length-1;
+      $("#scarea2").innerHTML=`<div class="bigscore">${score}/${S.bank.length}</div><p class="muted" style="text-align:center">${ok?"Certified — stamped ✅":"Within 1 of perfect stamps it."}</p>
+       <div class="row" style="justify-content:center"><button class="btn gold" onclick="s2tab('scen')">Replay</button>
+       <button class="btn ghost" onclick="aiScenario()">✨ Generate a fresh scenario with Claude</button></div><div id="aiscen" style="margin-top:12px"></div>`;
+      if(ok) markDone("scen");
+      return;
+    }
+    const s=S.bank[order[idx]];
+    $("#scarea2").innerHTML=`<p class="small muted">Scenario ${idx+1}/${order.length} · ${score} correct</p><p><b>${esc(s.sc)}</b></p>`+
+      s.opts.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join("")+`<div id="scwhy2"></div>`;
+    document.querySelectorAll("#scarea2 .opt").forEach(b=>{
+      b.onclick=()=>{ const i=+b.dataset.i;
+        document.querySelectorAll("#scarea2 .opt").forEach(x=>x.disabled=true);
+        b.classList.add(i===s.ans?"right":"wrong");
+        if(i!==s.ans) document.querySelector(`#scarea2 [data-i="${s.ans}"]`).classList.add("right"); else score++;
+        $("#scwhy2").innerHTML=`<div class="${i===s.ans?"feedback-good":"feedback-bad"}">${esc(s.why)}</div>`;
+        setTimeout(()=>{idx++;show();},2300); };
+    });
+  };
+  show();
+}
+async function aiScenario(){
+  const box=$("#aiscen");
+  if(!hasKey()){ box.innerHTML=keyBanner(); return; }
+  box.innerHTML=spinnerHTML("Claude is inventing a scenario…");
+  try{
+    const j=await askClaude(
+      `You create AP Human Geography Unit ${U.num} practice. Reply ONLY with JSON.`,
+      U.stage2.scenarios.aiPrompt + ` JSON: {"sc":"scenario text","opts":["choice1","choice2","choice3","choice4"],"ans":0-3,"why":"1-2 sentence explanation"}. Exactly one clearly best answer.`,
+      {json:true, maxTokens:500});
+    box.innerHTML=`<div class="card"><p><b>${esc(j.sc)}</b></p>`+
+      j.opts.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join("")+`<div id="aiwhy"></div>
+      <button class="btn sm ghost" style="margin-top:8px" onclick="aiScenario()">Another one ✨</button></div>`;
+    box.querySelectorAll(".opt").forEach(b=>{
+      b.onclick=()=>{ const i=+b.dataset.i;
+        box.querySelectorAll(".opt").forEach(x=>x.disabled=true);
+        b.classList.add(i===j.ans?"right":"wrong");
+        if(i!==j.ans) box.querySelector(`[data-i="${j.ans}"]`).classList.add("right");
+        $("#aiwhy").innerHTML=`<div class="${i===j.ans?"feedback-good":"feedback-bad"}">${esc(j.why)}</div>`; };
+    });
+  }catch(e){ box.innerHTML=`<div class="feedback-bad">AI error: ${esc(e.message)}</div>`; }
+}
+/* classifier */
+function renderClassifier(box){
+  const C = U.stage2.classifier;
+  let order=shuffle(C.bank.map((s,i)=>i)), idx=0, score=0;
+  box.innerHTML=`<div class="card"><h3>${C.icon} ${esc(C.title)}</h3><p class="small muted">${esc(C.intro)}</p><div id="rcarea"></div></div>`;
+  const show=()=>{
+    if(!$("#rcarea")) return;
+    if(idx>=order.length){
+      const ok=score>=C.bank.length-2;
+      $("#rcarea").innerHTML=`<div class="bigscore">${score}/${C.bank.length}</div><p class="muted" style="text-align:center">${ok?"Stamped ✅":"Within 2 of perfect stamps it."}</p>
+        <div class="row" style="justify-content:center"><button class="btn gold" onclick="s2tab('class')">Replay</button>
+        <button class="btn ghost" onclick="aiClassifier()">✨ Claude, serve a new one</button></div><div id="airc" style="margin-top:12px"></div>`;
+      if(ok) markDone("class");
+      return;
+    }
+    const s=C.bank[order[idx]];
+    $("#rcarea").innerHTML=`<p class="small muted">${idx+1}/${order.length} · ${score} correct</p><p style="font-size:1.15rem"><b>${esc(s.r)}</b></p>`+
+      C.labels.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join("")+`<div id="rcwhy"></div>`;
+    document.querySelectorAll("#rcarea .opt").forEach(b=>{
+      b.onclick=()=>{ const i=+b.dataset.i;
+        document.querySelectorAll("#rcarea .opt").forEach(x=>x.disabled=true);
+        b.classList.add(i===s.a?"right":"wrong");
+        if(i!==s.a) document.querySelector(`#rcarea [data-i="${s.a}"]`).classList.add("right"); else score++;
+        $("#rcwhy").innerHTML=`<div class="${i===s.a?"feedback-good":"feedback-bad"}">${esc(s.why)}</div>`;
+        setTimeout(()=>{idx++;show();},2200); };
+    });
+  };
+  show();
+}
+async function aiClassifier(){
+  const box=$("#airc"); const C=U.stage2.classifier;
+  if(!hasKey()){ box.innerHTML=keyBanner(); return; }
+  box.innerHTML=spinnerHTML("Scouting…");
+  try{
+    const j=await askClaude(`You create AP Human Geography Unit ${U.num} practice. Reply ONLY with JSON.`,
+      C.aiPrompt + ` Answer index maps to: ${C.labels.map((l,i)=>i+"="+l).join(", ")}. JSON: {"r":"item","a":0-${C.labels.length-1},"why":"1-2 sentences"}`,
+      {json:true, maxTokens:300});
+    box.innerHTML=`<div class="card"><p style="font-size:1.1rem"><b>${esc(j.r)}</b></p>`+
+      C.labels.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join("")+`<div id="aircwhy"></div>
+      <button class="btn sm ghost" style="margin-top:8px" onclick="aiClassifier()">Another ✨</button></div>`;
+    box.querySelectorAll(".opt").forEach(b=>{ b.onclick=()=>{ const i=+b.dataset.i;
+      box.querySelectorAll(".opt").forEach(x=>x.disabled=true);
+      b.classList.add(i===j.a?"right":"wrong");
+      if(i!==j.a) box.querySelector(`[data-i="${j.a}"]`).classList.add("right");
+      $("#aircwhy").innerHTML=`<div class="${i===j.a?"feedback-good":"feedback-bad"}">${esc(j.why)}</div>`; };});
+  }catch(e){ box.innerHTML=`<div class="feedback-bad">AI error: ${esc(e.message)}</div>`; }
+}
+/* binary/ternary quick-call */
+function renderBinary(box){
+  const B = U.stage2.binary;
+  let order=shuffle(B.bank.map((s,i)=>i)), idx=0, score=0;
+  box.innerHTML=`<div class="card"><h3>${B.icon} ${esc(B.title)}</h3><p class="small muted">${esc(B.intro)}</p><div id="ssarea"></div></div>`;
+  const show=()=>{
+    if(!$("#ssarea")) return;
+    if(idx>=order.length){
+      const ok=score>=B.bank.length-1;
+      $("#ssarea").innerHTML=`<div class="bigscore">${score}/${B.bank.length}</div><p class="muted" style="text-align:center">${ok?"Stamped ✅":"Within 1 of perfect stamps it."}</p><div class="row" style="justify-content:center"><button class="btn gold" onclick="s2tab('binary')">Replay</button></div>`;
+      if(ok) markDone("binary");
+      return;
+    }
+    const s=B.bank[order[idx]];
+    $("#ssarea").innerHTML=`<p class="small muted">${idx+1}/${order.length} · ${score} correct</p><p><b>${esc(s.ev)}</b></p>${s.q?`<p class="muted small">${esc(s.q)}</p>`:""}`+
+      B.choices.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join("")+`<div id="sswhy"></div>`;
+    document.querySelectorAll("#ssarea .opt").forEach(b=>{
+      b.onclick=()=>{ const i=+b.dataset.i;
+        document.querySelectorAll("#ssarea .opt").forEach(x=>x.disabled=true);
+        b.classList.add(i===s.a?"right":"wrong");
+        if(i!==s.a) document.querySelector(`#ssarea [data-i="${s.a}"]`).classList.add("right"); else score++;
+        $("#sswhy").innerHTML=`<div class="${i===s.a?"feedback-good":"feedback-bad"}">${esc(s.why)}</div>`;
+        setTimeout(()=>{idx++;show();},2300); };
+    });
+  };
+  show();
+}
+/* DOK2 short answers */
+function renderDok2SA(box){
+  box.innerHTML=`<div class="card"><h3>✍️ Short Answers <span class="tag dok2">DOK 2</span></h3>
+   <p class="small muted">2–4 sentences each. Claude grades cold against the rubric points, explains warmly, then lets you revise.</p>
+   ${U.stage2.sa.map((s,i)=>`<div style="border-top:1px dashed var(--line); padding:14px 0" id="sawrap${i}">
+     <p><b>Q${i+1}.</b> ${esc(s.q)} <span class="tag">${s.lo}</span> ${P.done["sa"+i]?"<span class='tag core'>✅ passed</span>":""}</p>
+     <textarea id="sa${i}" placeholder="Your answer…"></textarea>
+     <div class="row" style="margin-top:6px"><button class="btn sm" onclick="gradeSA(${i}, false)">Submit for grading</button></div>
+     <div id="safb${i}"></div></div>`).join("")}</div>`;
+}
+async function gradeSA(i, isRevision){
+  const s=U.stage2.sa[i], ans=$("#sa"+i).value.trim(), fb=$("#safb"+i);
+  if(!ans){ fb.innerHTML=`<div class="feedback-bad">Write an answer first.</div>`; return; }
+  if(!hasKey()){ fb.innerHTML=keyBanner()+selfCheckHTML(s.pts); return; }
+  fb.innerHTML=spinnerHTML("The cold reader is grading…");
+  try{
+    const j=await askClaude(GRADER_PERSONA,
+`Question (${s.lo}): ${s.q}
+
+Rubric — award 1 point per element, only if genuinely present:
+${s.pts.map((p,k)=>(k+1)+". "+p).join("\n")}
+
+Student answer${isRevision?" (REVISION after your earlier feedback)":""}:
+"""${ans}"""
+
+Reply ONLY with JSON:
+{"points":[{"n":1,"earned":true|false,"reason":"quote their words; say exactly why earned/not"},...],
+ "praise":"1-2 warm sentences on what they did well",
+ "fix":"if any point missed: precisely what to add or change; else empty string"}`,
+      {json:true, maxTokens:900});
+    const earned=j.points.filter(p=>p.earned).length, total=s.pts.length;
+    fb.innerHTML = `<div style="margin-top:10px">
+      ${j.points.map(p=>`<div class="gr-row"><div class="gr-ic">${p.earned?"✅":"❌"}</div><div class="gr-pt">Point ${p.n}</div><div class="small">${esc(p.reason)}</div></div>`).join("")}
+      <div class="feedback-good"><b>${earned}/${total}.</b> ${esc(j.praise)}</div>
+      ${earned<total?`<div class="feedback-bad"><b>To earn the rest:</b> ${esc(j.fix)}</div>
+        <button class="btn sm gold" onclick="gradeSA(${i}, true)">Revise & resubmit ↺</button>`:""}
+    </div>`;
+    if(earned===total){ markDone("sa"+i); fb.innerHTML += `<div class="confetti">🎉 Full credit — stamped!</div>`; }
+  }catch(e){ fb.innerHTML=`<div class="feedback-bad">AI error: ${esc(e.message)}</div>`+selfCheckHTML(s.pts); }
+}
+
+/* ================= STAGE 3 ================= */
+function renderStage3(app){
+  app.innerHTML=`<div class="card"><h2>Stage III · Think Like a Geographer <span class="tag dok3">DOK 3</span></h2>
+   <p class="small muted">Learning target: <i>${esc(U.stage3.target)}</i> Success = <b>examine and explain with evidence</b>.</p>
+   ${keyBanner()}
+   <div class="row">
+    ${U.stage3.frqs.map((f,i)=>`<button class="btn" onclick="s3tab('frq${i}')">${f.icon} ${esc(f.title)}</button>`).join("")}
+    <button class="btn" onclick="s3tab('datachal')">${U.stage3.dataChallenge.icon} ${esc(U.stage3.dataChallenge.title)}</button>
+   </div></div><div id="s3box"></div>`;
+  s3tab("frq0");
+}
+function s3tab(w){ const b=$("#s3box"); b.innerHTML="";
+  if(w==="datachal") return renderDataChallenge(b);
+  renderFRQ(b, +w.replace("frq","")); }
+function renderFRQ(box, fi){
+  const f=U.stage3.frqs[fi];
+  if(!P.frq[f.id]) P.frq[f.id]={earned:{}};
+  const st=P.frq[f.id];
+  box.innerHTML=`<div class="card"><h3>${esc(f.title)} <span class="tag dok3">${f.parts.length}-point rubric</span></h3>
+   <p class="small muted">${esc(f.intro)}</p>
+   ${svgStim(f.stim)}
+   <div class="scorebar" id="frqbar">${f.parts.map(p=>`<div class="pt ${st.earned[p.k]?"won":""}" id="pt${f.id}${p.k}">${p.k}</div>`).join("")}</div>
+   ${f.parts.map(p=>`<div style="border-top:1px dashed var(--line); padding:12px 0">
+     <p><b>${p.k}.</b> ${esc(p.q)} ${st.earned[p.k]?"<span class='tag core'>✅ earned</span>":""}</p>
+     <textarea id="frq_${f.id}_${p.k}" placeholder="Answer part ${p.k}…"></textarea>
+   </div>`).join("")}
+   <div class="row"><button class="btn gold" onclick="gradeFRQ(${fi}, false)">Submit to the AP reader</button></div>
+   <div id="frqfb_${f.id}"></div></div>`;
+}
+async function gradeFRQ(fi, isRevision){
+  const f=U.stage3.frqs[fi], st=P.frq[f.id], fb=$("#frqfb_"+f.id);
+  const answers={};
+  let any=false;
+  f.parts.forEach(p=>{ const t=$(`#frq_${f.id}_${p.k}`).value.trim(); if(t && !st.earned[p.k]){ answers[p.k]=t; any=true; } });
+  if(!any){ fb.innerHTML=`<div class="feedback-bad">Nothing new to grade — answer at least one unearned part.</div>`; return; }
+  if(!hasKey()){ fb.innerHTML=keyBanner()+`<details class="small"><summary>Self-check rubric</summary><ol>${f.parts.map(p=>`<li><b>${p.k}:</b> ${esc(p.pt)}</li>`).join("")}</ol></details>`; return; }
+  fb.innerHTML=spinnerHTML("The reader has your booklet…");
+  try{
+    const j=await askClaude(GRADER_PERSONA,
+`Stimulus context: ${f.intro} ${f.stimDesc||""}
+
+FRQ parts and rubric (1 point each):
+${f.parts.filter(p=>answers[p.k]).map(p=>`Part ${p.k}: ${p.q}\nRubric: ${p.pt}`).join("\n\n")}
+
+Student answers${isRevision?" (REVISIONS of previously missed parts)":""}:
+${Object.entries(answers).map(([k,v])=>`Part ${k}: """${v}"""`).join("\n")}
+
+Reply ONLY with JSON:
+{"parts":[{"k":"A","earned":true|false,"reason":"cold verdict, warm explanation — quote their words, state exactly what earns the point"}...],
+ "overall":"2-3 warm sentences: strongest habit shown + the single most important upgrade"}`,
+      {json:true, maxTokens:1600});
+    j.parts.forEach(p=>{ if(p.earned && !st.earned[p.k]){ st.earned[p.k]=true; const dot=$(`#pt${f.id}${p.k}`); if(dot) dot.classList.add("won"); }
+      else if(!p.earned){ const dot=$(`#pt${f.id}${p.k}`); if(dot){ dot.classList.add("lost"); setTimeout(()=>dot&&dot.classList.remove("lost"),2500); } } });
+    save();
+    const total=Object.keys(st.earned).length;
+    fb.innerHTML = j.parts.map(p=>`<div class="gr-row"><div class="gr-ic">${p.earned?"✅":"❌"}</div><div class="gr-pt">Part ${p.k}</div><div class="small">${esc(p.reason)}</div></div>`).join("")
+      + `<div class="feedback-good"><b>Score so far: ${total}/${f.parts.length}.</b> ${esc(j.overall)}</div>`
+      + (total<f.parts.length?`<div class="banner info">Revise the ❌ parts above and resubmit — the reader regrades only what's still open.</div>`:"");
+    if(total===f.parts.length){ markDone("frq_"+f.id); fb.innerHTML+=`<div class="confetti">🎉 ${total}/${total} — a perfect FRQ. Stamped!</div>`; }
+  }catch(e){ fb.innerHTML=`<div class="feedback-bad">AI error: ${esc(e.message)}</div>`; }
+}
+/* data challenge (multi-stimulus + capstone) */
+function renderDataChallenge(box){
+  const D = U.stage3.dataChallenge;
+  let lvl=0; const notes=[];
+  box.innerHTML=`<div class="card"><h3>${D.icon} ${esc(D.title)} <span class="tag dok3">DOK 3</span></h3>
+   <p class="small muted">${esc(D.intro)}</p>
+   <div id="dcarea"></div></div>`;
+  const show=()=>{
+    if(!$("#dcarea")) return;
+    if(lvl<D.levels.length){
+      const L=D.levels[lvl];
+      $("#dcarea").innerHTML = svgStim(L.stim) +
+       `<p class="small muted" style="margin-top:6px">${esc(L.note)}</p>
+        <p><b>${esc(L.prompt||("Describe what you observe in: "+L.name))}</b></p>
+        <textarea id="dcnote"></textarea>
+        <div class="row" style="margin-top:8px"><button class="btn" onclick="window.__dcNext()">Next →</button></div>`;
+      window.__dcNext=()=>{ const t=$("#dcnote").value.trim(); if(!t){alert("Write your observation first — that's the evidence trail.");return;} notes.push(t); lvl++; show(); };
+    } else {
+      $("#dcarea").innerHTML = `<div class="grid3">${D.levels.map(L=>svgStim(L.stim)).join("")}</div>
+        <p style="margin-top:10px"><b>Capstone:</b> ${esc(D.finalQ)}</p>
+        <textarea id="dcfinal" style="min-height:130px"></textarea>
+        <div class="row" style="margin-top:8px"><button class="btn gold" onclick="window.__dcGrade()">Submit to the reader</button></div><div id="dcfb"></div>`;
+      window.__dcGrade=async ()=>{
+        const ans=$("#dcfinal").value.trim(), fb=$("#dcfb");
+        if(!ans){fb.innerHTML=`<div class="feedback-bad">Write the capstone answer first.</div>`;return;}
+        if(!hasKey()){ fb.innerHTML=keyBanner()+selfCheckHTML(D.pts); return; }
+        fb.innerHTML=spinnerHTML("Grading the capstone…");
+        try{
+          const j=await askClaude(GRADER_PERSONA,
+`Task: ${D.finalQ}
+
+The student first wrote these stage-by-stage observations:
+${D.levels.map((L,i)=>`${L.name}: """${notes[i]}"""`).join("\n")}
+
+Rubric (1 pt each):
+${D.pts.map((p,i)=>(i+1)+". "+p).join("\n")}
+
+Capstone answer: """${ans}"""
+
+Reply ONLY with JSON: {"points":[{"n":1,"earned":true,"reason":"..."},...],"praise":"...","fix":"..."}`,
+            {json:true, maxTokens:1000});
+          const earned=j.points.filter(p=>p.earned).length;
+          fb.innerHTML=j.points.map(p=>`<div class="gr-row"><div class="gr-ic">${p.earned?"✅":"❌"}</div><div class="gr-pt">Point ${p.n}</div><div class="small">${esc(p.reason)}</div></div>`).join("")+
+            `<div class="feedback-good"><b>${earned}/${D.pts.length}.</b> ${esc(j.praise)}</div>`+
+            (earned<D.pts.length?`<div class="feedback-bad">${esc(j.fix)}</div><button class="btn sm gold" onclick="window.__dcGrade()">Revise & resubmit ↺</button>`:"");
+          if(earned===D.pts.length){ markDone("datachal"); fb.innerHTML+=`<div class="confetti">🎉 Challenge cleared — stamped.</div>`; }
+        }catch(e){ fb.innerHTML=`<div class="feedback-bad">AI error: ${esc(e.message)}</div>`; }
+      };
+    }
+  };
+  show();
+}
+
+/* ================= STAGE 4 ================= */
+function renderStage4(app){
+  app.innerHTML=`<div class="card"><h2>Stage IV · ${esc(U.stage4.name)} <span class="tag dok4">DOK 4</span></h2>
+   <p class="small muted">Learning target: <i>${esc(U.stage4.target)}</i> Success = <b>explore and explain with examples and evidence</b>.</p>
+   ${keyBanner()}
+   <div class="row">
+     <button class="btn" onclick="s4tab('debate')">⚔️ ${esc(U.stage4.debate.title)}</button>
+     <button class="btn" onclick="s4tab('sketch')">${U.stage4.sketch.icon} ${esc(U.stage4.sketch.title)}</button>
+   </div></div><div id="s4box"></div>`;
+  s4tab("debate");
+}
+function s4tab(w){ const b=$("#s4box"); b.innerHTML=""; (w==="debate"?renderDebate:renderSketch)(b); }
+/* debate */
+let DB=null;
+function renderDebate(box){
+  const D=U.stage4.debate;
+  box.innerHTML=`<div class="card"><h3>⚔️ ${esc(D.title)}</h3>
+   <p class="small muted">${esc(D.intro)}</p>
+   <div class="row"><select id="dbtopic">${D.topics.map((t,i)=>`<option value="${i}">${esc(t)}</option>`).join("")}</select>
+   <button class="btn gold" onclick="startDebate()">Take the podium ▶</button></div>
+   <div id="dbarea" style="margin-top:12px"></div></div>`;
+}
+async function startDebate(){
+  const D=U.stage4.debate;
+  if(!hasKey()){ $("#dbarea").innerHTML=keyBanner(); return; }
+  DB={topic:D.topics[+$("#dbtopic").value], round:0, history:[], mine:[]};
+  $("#dbarea").innerHTML=`<div class="chatbox" id="dbchat"></div><div id="dbinput"></div>`;
+  addMsg("judge","THE JUDGE", `Debate topic — ${DB.topic}\nClaude argues as ${D.aiRole}. You speak as ${D.myRole}. Three rounds. Make claims, give reasoning, cite real-world evidence.`);
+  await claudeDebateTurn(`Open the debate: 3-5 punchy sentences arguing your position with at least one real-world example. Stay in character.`);
+  showDebateInput();
+}
+function addMsg(cls, who, text){
+  const c=$("#dbchat"); if(!c) return;
+  c.appendChild(el("div",{class:"msg "+cls},`<div class="who">${esc(who)}</div>${esc(text)}`));
+  c.scrollTop=c.scrollHeight;
+}
+async function claudeDebateTurn(instruction){
+  const D=U.stage4.debate;
+  addMsg("ai","CLAUDE · "+D.aiRole.toUpperCase(),"…");
+  const c=$("#dbchat");
+  try{
+    const sys=`${D.persona} Topic: ${DB.topic}. Keep replies 3-6 sentences, vivid, specific, respectful but competitive. You may not invent facts. If the student makes a strong point, concede its force before counterattacking.`;
+    const txt=await askClaude(sys, instruction, {history:DB.history, maxTokens:600});
+    DB.history.push({role:"user",content:instruction},{role:"assistant",content:txt});
+    c.lastChild.remove(); addMsg("ai","CLAUDE · "+D.aiRole.toUpperCase(), txt);
+  }catch(e){ c.lastChild.remove(); addMsg("judge","ERROR", e.message); }
+}
+function showDebateInput(){
+  const D=U.stage4.debate;
+  $("#dbinput").innerHTML=`<textarea id="dbsay" placeholder="Round ${DB.round+1}/3 — your rebuttal as ${esc(D.myRole)} (claim → reasoning → real-world evidence)…"></textarea>
+   <div class="row" style="margin-top:6px"><button class="btn" onclick="debateReply()">Deliver rebuttal ⚔️</button></div>`;
+}
+async function debateReply(){
+  const D=U.stage4.debate;
+  const t=$("#dbsay").value.trim(); if(!t) return;
+  DB.mine.push(t); addMsg("me","YOU · "+D.myRole.toUpperCase(), t); DB.round++;
+  $("#dbinput").innerHTML=spinnerHTML("Opponent preparing…");
+  if(DB.round<3){
+    await claudeDebateTurn(`The student rebutted: """${t}""" — counter it in character, escalate with a new example.`);
+    showDebateInput();
+  } else {
+    await claudeDebateTurn(`The student's final rebuttal: """${t}""" — give a brief closing statement (2-3 sentences), then yield to the judge.`);
+    $("#dbinput").innerHTML=spinnerHTML("The Judge is writing the decision…");
+    try{
+      const j=await askClaude(GRADER_PERSONA,
+`You are now THE JUDGE of a debate (topic: ${DB.topic}; Claude argued as ${D.aiRole}, the student as ${D.myRole}).
+Write a judge's decision in the exact style of AP scoring commentary. The student's three rebuttals were:
+Round 1: """${DB.mine[0]}"""
+Round 2: """${DB.mine[1]}"""
+Round 3: """${DB.mine[2]}"""
+
+Requirements: QUOTE at least three of the student's own sentences/phrases verbatim (in quotation marks) and evaluate each as an AP reader would (claim? reasoning? evidence?). Score each round 0-2 (claim-reasoning-evidence), give a total out of 6, declare a winner honestly (Claude wins if the student's argumentation was weak), and end with one sentence connecting the debate to the real world today. Reply ONLY with JSON: {"decision":"the full commentary text","score":0-6,"winner":"student"|"claude"}`,
+        {json:true, maxTokens:1200});
+      $("#dbinput").innerHTML="";
+      addMsg("judge","THE JUDGE'S DECISION — "+j.score+"/6 — winner: "+j.winner.toUpperCase(), j.decision);
+      if(j.score>=4){ markDone("debate"); addMsg("judge","🎉","Stamped: The Great Debate complete."); }
+      else addMsg("judge","REMATCH?","Score 4+/6 to stamp this. The podium awaits.");
+    }catch(e){ $("#dbinput").innerHTML=`<div class="feedback-bad">AI error: ${esc(e.message)}</div>`; }
+  }
+}
+/* sketch + Socratic interview */
+let VM=null;
+function renderSketch(box){
+  const S=U.stage4.sketch;
+  box.innerHTML=`<div class="card"><h3>${S.icon} ${esc(S.title)}</h3>
+   <p class="small muted">${esc(S.intro)}</p>
+   <canvas id="vmap" width="640" height="360"></canvas>
+   <div class="row" style="margin-top:6px">
+     <button class="btn sm ghost" onclick="vmClear()">Clear sketch</button>
+     <input type="text" id="vmname" placeholder="${esc(S.namePlaceholder)}" style="flex:1; min-width:200px">
+   </div>
+   <p style="margin-top:10px"><b>${esc(S.traitsLabel)}</b></p>
+   <textarea id="vmtraits" placeholder="1) …  2) …  3) …"></textarea>
+   <div class="row" style="margin-top:8px"><button class="btn gold" onclick="vmSubmit()">Begin the interview 🎙️</button></div>
+   <div id="vmchat" style="margin-top:12px"></div></div>`;
+  const cv=$("#vmap"), ctx=cv.getContext("2d");
+  ctx.fillStyle="#f3ecd8"; ctx.fillRect(0,0,640,360);
+  ctx.strokeStyle="#c9b98a"; for(let x=0;x<640;x+=40){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,360);ctx.stroke();}
+  for(let y=0;y<360;y+=40){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(640,y);ctx.stroke();}
+  ctx.strokeStyle="#a33b2e"; ctx.lineWidth=3; ctx.lineJoin="round";
+  let drawing=false, drew=false;
+  const pos=e=>{ const r=cv.getBoundingClientRect(); const p=e.touches?e.touches[0]:e;
+    return [(p.clientX-r.left)*640/r.width,(p.clientY-r.top)*360/r.height]; };
+  const down=e=>{drawing=true; drew=true; const [x,y]=pos(e); ctx.beginPath(); ctx.moveTo(x,y); e.preventDefault();};
+  const move=e=>{if(!drawing)return; const [x,y]=pos(e); ctx.lineTo(x,y); ctx.stroke(); e.preventDefault();};
+  const up=()=>drawing=false;
+  cv.onmousedown=down; cv.onmousemove=move; cv.onmouseup=cv.onmouseleave=up;
+  cv.ontouchstart=down; cv.ontouchmove=move; cv.ontouchend=up;
+  window.vmClear=()=>{ renderSketch($("#s4box")); };
+  window.__vmDrew=()=>drew;
+}
+async function vmSubmit(){
+  const S=U.stage4.sketch;
+  const name=$("#vmname").value.trim(), traits=$("#vmtraits").value.trim(), chat=$("#vmchat");
+  if(!name||!traits){ chat.innerHTML=`<div class="feedback-bad">${esc(S.needBoth)}</div>`; return; }
+  if(!window.__vmDrew()){ chat.innerHTML=`<div class="feedback-bad">Sketch first — even a rough version. Commit to the drawing; that's the point.</div>`; return; }
+  if(!hasKey()){ chat.innerHTML=keyBanner(); return; }
+  VM={history:[], n:0};
+  chat.innerHTML=`<div class="chatbox" id="vmchatbox"></div><div id="vminput"></div>`;
+  VM.sys = S.interviewSys.replace("{NAME}", name).replace("{TRAITS}", traits);
+  $("#vminput").innerHTML=spinnerHTML("The professor is looking at your sketch…");
+  try{
+    const q=await askClaude(VM.sys, `The student has finished the sketch and is ready. Ask question 1.`, {maxTokens:300});
+    VM.history.push({role:"user",content:"The student has finished the sketch and is ready. Ask question 1."},{role:"assistant",content:q});
+    vmAdd("ai","PROFESSOR",q); vmInput();
+  }catch(e){ chat.innerHTML=`<div class="feedback-bad">AI error: ${esc(e.message)}</div>`; }
+}
+function vmAdd(cls,who,txt){ const c=$("#vmchatbox"); c.appendChild(el("div",{class:"msg "+cls},`<div class="who">${esc(who)}</div>${esc(txt)}`)); c.scrollTop=c.scrollHeight; }
+function vmInput(){ $("#vminput").innerHTML=`<textarea id="vmsay" placeholder="Your answer…"></textarea><div class="row" style="margin-top:6px"><button class="btn" onclick="vmReply()">Answer</button></div>`; }
+async function vmReply(){
+  const t=$("#vmsay").value.trim(); if(!t) return;
+  vmAdd("me","YOU",t); VM.n++;
+  $("#vminput").innerHTML=spinnerHTML("…");
+  const instr = VM.n<3 ? `Student's answer: """${t}""" — briefly acknowledge, then ask question ${VM.n+1}.` :
+    `Student's final answer: """${t}""" — now give the closing reflection as instructed.`;
+  try{
+    const r=await askClaude(VM.sys, instr, {history:VM.history, maxTokens:500});
+    VM.history.push({role:"user",content:instr},{role:"assistant",content:r});
+    vmAdd(VM.n<3?"ai":"judge", VM.n<3?"PROFESSOR":"PROFESSOR — CLOSING REFLECTION", r);
+    if(VM.n<3) vmInput(); else { $("#vminput").innerHTML=""; markDone("sketch"); vmAdd("judge","🎉","Stamped."); }
+  }catch(e){ $("#vminput").innerHTML=`<div class="feedback-bad">AI error: ${esc(e.message)}</div>`; }
+}
+
+/* ================= STAGE 5: BOSS ================= */
+let BOSS=null;
+function renderStage5(app){
+  app.innerHTML=`<div class="card"><h2>Stage V · Boss Battle <span class="tag">Personal Progress Check</span></h2>
+   <p class="small muted">Mirrors AP Classroom's PPC ${U.num}: <b>20 multiple-choice</b> + <b>1 stimulus FRQ</b> graded by the cold reader. Your report breaks results down by topic and learning objective.</p>
+   ${keyBanner()}
+   ${P.boss?`<div class="banner info">Last run: ${P.boss.mc}/20 MC · FRQ ${P.boss.frq==null?"—":P.boss.frq+"/"+U.stage3.frqs[0].parts.length}</div>`:""}
+   <button class="btn red" onclick="startBoss()">⚔️ Enter the arena</button>
+   <div id="bossarea" style="margin-top:14px"></div></div>`;
+}
+function startBoss(){
+  BOSS={order:shuffle(BOSS_MC.map((q,i)=>i)), idx:0, right:[], wrong:[]};
+  bossQ();
+}
+function bossQ(){
+  const area=$("#bossarea");
+  if(!area) return;
+  if(BOSS.idx>=BOSS.order.length) return bossFRQ();
+  const q=BOSS_MC[BOSS.order[BOSS.idx]];
+  area.innerHTML=`<p class="small muted">Question ${BOSS.idx+1}/20</p><p><b>${esc(q.q)}</b></p>`+
+    q.o.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join("");
+  area.querySelectorAll(".opt").forEach(b=>{
+    b.onclick=()=>{ const i=+b.dataset.i;
+      area.querySelectorAll(".opt").forEach(x=>x.disabled=true);
+      b.classList.add(i===q.a?"right":"wrong");
+      if(i===q.a) BOSS.right.push(q); else { BOSS.wrong.push(q); area.querySelector(`[data-i="${q.a}"]`).classList.add("right"); }
+      setTimeout(()=>{BOSS.idx++; bossQ();}, i===q.a?450:1300); };
+  });
+}
+function bossFRQ(){
+  const f=U.stage3.frqs[0];
+  $("#bossarea").innerHTML=`<div class="banner info"><b>MC complete: ${BOSS.right.length}/20.</b> Now the stimulus FRQ — answer all parts, one submission, exam conditions.</div>
+   ${svgStim(f.stim)}
+   <p class="small muted">${esc(f.intro)}</p>
+   ${f.parts.map(p=>`<p style="margin-top:8px"><b>${p.k}.</b> ${esc(p.q)}</p><textarea id="bfrq${p.k}"></textarea>`).join("")}
+   <div class="row" style="margin-top:8px"><button class="btn gold" onclick="bossGrade()">Submit the whole booklet</button>
+   <button class="btn ghost" onclick="bossReport(null)">Skip FRQ → report MC only</button></div><div id="bossfb"></div>`;
+}
+async function bossGrade(){
+  const f=U.stage3.frqs[0], fb=$("#bossfb");
+  const answers=f.parts.map(p=>({k:p.k, q:p.q, pt:p.pt, a:$("#bfrq"+p.k).value.trim()}));
+  if(answers.some(x=>!x.a)){ fb.innerHTML=`<div class="feedback-bad">Exam conditions: every part needs an answer (even a brave guess).</div>`; return; }
+  if(!hasKey()){ fb.innerHTML=keyBanner(); return; }
+  fb.innerHTML=spinnerHTML("Reading all parts…");
+  try{
+    const j=await askClaude(GRADER_PERSONA,
+`Stimulus: ${f.intro} ${f.stimDesc||""}
+
+Grade all ${f.parts.length} parts, 1 point each, cold:
+${answers.map(x=>`Part ${x.k}: ${x.q}\nRubric: ${x.pt}\nStudent: """${x.a}"""`).join("\n\n")}
+
+Reply ONLY with JSON: {"parts":[{"k":"A","earned":true,"reason":"..."},...],"overall":"warm 2-3 sentence wrap-up"}`,
+      {json:true, maxTokens:1800});
+    const sc=j.parts.filter(p=>p.earned).length;
+    fb.innerHTML=j.parts.map(p=>`<div class="gr-row"><div class="gr-ic">${p.earned?"✅":"❌"}</div><div class="gr-pt">Part ${p.k}</div><div class="small">${esc(p.reason)}</div></div>`).join("");
+    bossReport(sc, j.overall);
+  }catch(e){ fb.innerHTML=`<div class="feedback-bad">AI error: ${esc(e.message)}</div>`; }
+}
+function bossReport(frqScore, overall){
+  P.boss={mc:BOSS.right.length, frq:frqScore}; save();
+  const byTopic={};
+  Object.keys(TOPICS).forEach(t=>byTopic[t]={r:0,w:0});
+  BOSS.right.forEach(q=>{ if(byTopic[q.t]) byTopic[q.t].r++; });
+  BOSS.wrong.forEach(q=>{ if(byTopic[q.t]) byTopic[q.t].w++; });
+  const rows=Object.keys(TOPICS).map(t=>{
+    const {r,w}=byTopic[t]; const tot=r+w; if(!tot) return "";
+    const pct=Math.round(100*r/tot);
+    const loop = pct<100 ? `<a href="#" onclick="go('stage1');return false;">drill vocab</a> · <a href="#" onclick="go('stage2');return false;">reapply</a>` : "—";
+    return `<tr><td>${t} ${esc(TOPICS[t].name)}</td><td>${TOPICS[t].lo}</td><td>${r}/${tot} (${pct}%)</td><td class="small">${loop}</td></tr>`;
+  }).join("");
+  const mcPct=Math.round(100*BOSS.right.length/20);
+  const maxFrq=U.stage3.frqs[0].parts.length;
+  const passed = mcPct>=80 && (frqScore==null || frqScore>=maxFrq-2);
+  $("#bossarea").insertAdjacentHTML("beforeend", `
+   <div class="card" style="margin-top:14px"><h2>📜 Expedition Report</h2>
+    <div class="bigscore">${BOSS.right.length}/20 MC ${frqScore!=null?`· ${frqScore}/${maxFrq} FRQ`:""}</div>
+    ${overall?`<p class="muted" style="text-align:center">${esc(overall)}</p>`:""}
+    <table class="report"><tr><th>Topic</th><th>LO</th><th>MC score</th><th>Loop back</th></tr>${rows}</table>
+    ${passed?`<div class="confetti" style="margin-top:12px">🏅🌍 PASSPORT COMPLETE — Unit ${U.num} conquered. 🌍🏅</div>`:`<div class="banner warn" style="margin-top:12px">80%+ MC (and a strong FRQ) earns the passport seal. The loop-back links target your weakest topics.</div>`}
+   </div>`);
+  if(passed) markDone("boss");
+}
+
+/* ---------- init ---------- */
+renderNav(); go("home");
+
+</script>
+</html>
